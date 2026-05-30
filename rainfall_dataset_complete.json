@@ -1,0 +1,3048 @@
+{
+  "Andaman And Nicobar Islands": [
+    {
+      "district": "Nicobar",
+      "rainfall_mm": 1562.8
+    },
+    {
+      "district": "North & Middle Andaman",
+      "rainfall_mm": 894.2
+    },
+    {
+      "district": "South Andaman",
+      "rainfall_mm": 1937.1
+    }
+  ],
+  "Arunachal Pradesh": [
+    {
+      "district": "Anjaw",
+      "rainfall_mm": 1567.4
+    },
+    {
+      "district": "Changlang",
+      "rainfall_mm": 900.5
+    },
+    {
+      "district": "Dibang Valley",
+      "rainfall_mm": 383.0
+    },
+    {
+      "district": "East Kameng",
+      "rainfall_mm": 950.2
+    },
+    {
+      "district": "East Siang",
+      "rainfall_mm": 967.5
+    },
+    {
+      "district": "Kurung Kumey",
+      "rainfall_mm": 799.6
+    },
+    {
+      "district": "Lohit",
+      "rainfall_mm": 953.3
+    },
+    {
+      "district": "Lower Dibang Valley",
+      "rainfall_mm": 826.9
+    },
+    {
+      "district": "Lower Subansiri",
+      "rainfall_mm": 1776.4
+    },
+    {
+      "district": "Papumpara",
+      "rainfall_mm": 497.6
+    },
+    {
+      "district": "Tawang",
+      "rainfall_mm": 1623.2
+    },
+    {
+      "district": "Tirap",
+      "rainfall_mm": 980.9
+    },
+    {
+      "district": "Upper Siang",
+      "rainfall_mm": 1135.4
+    },
+    {
+      "district": "Upper Subansiri",
+      "rainfall_mm": 789.1
+    },
+    {
+      "district": "West Kameng",
+      "rainfall_mm": 795.9
+    },
+    {
+      "district": "West Siang",
+      "rainfall_mm": 674.4
+    }
+  ],
+  "Assam": [
+    {
+      "district": "Bajali",
+      "rainfall_mm": 671.8
+    },
+    {
+      "district": "Baksa",
+      "rainfall_mm": 1035.8
+    },
+    {
+      "district": "Barpeta",
+      "rainfall_mm": 929.9
+    },
+    {
+      "district": "Biswanath",
+      "rainfall_mm": 704.0
+    },
+    {
+      "district": "Bongaigaon",
+      "rainfall_mm": 849.2
+    },
+    {
+      "district": "Cachar",
+      "rainfall_mm": 897.6
+    },
+    {
+      "district": "Charaideo",
+      "rainfall_mm": 668.2
+    },
+    {
+      "district": "Chirang",
+      "rainfall_mm": 1065.8
+    },
+    {
+      "district": "Darrang",
+      "rainfall_mm": 1594.8
+    },
+    {
+      "district": "Dhemaji",
+      "rainfall_mm": 1379.0
+    },
+    {
+      "district": "Dhubri",
+      "rainfall_mm": 1265.9
+    },
+    {
+      "district": "Dibrugarh",
+      "rainfall_mm": 579.1
+    },
+    {
+      "district": "Dima Hasao",
+      "rainfall_mm": 1170.5
+    },
+    {
+      "district": "Goalpara",
+      "rainfall_mm": 986.7
+    },
+    {
+      "district": "Golaghat",
+      "rainfall_mm": 928.0
+    },
+    {
+      "district": "Hailakandi",
+      "rainfall_mm": 682.9
+    },
+    {
+      "district": "Hojai",
+      "rainfall_mm": 1030.3
+    },
+    {
+      "district": "Jorhat",
+      "rainfall_mm": 823.6
+    },
+    {
+      "district": "Kamrup (Rural)",
+      "rainfall_mm": 1358.1
+    },
+    {
+      "district": "Kamrup Metro.",
+      "rainfall_mm": 766.6
+    },
+    {
+      "district": "Karbi Anglong",
+      "rainfall_mm": 1024.7
+    },
+    {
+      "district": "Kokrajhar",
+      "rainfall_mm": 681.2
+    },
+    {
+      "district": "Lakhimpur",
+      "rainfall_mm": 637.4
+    },
+    {
+      "district": "Majuli",
+      "rainfall_mm": 504.4
+    },
+    {
+      "district": "Morigaon",
+      "rainfall_mm": 1598.0
+    },
+    {
+      "district": "Nagaon",
+      "rainfall_mm": 1653.0
+    },
+    {
+      "district": "Nalbari",
+      "rainfall_mm": 965.8
+    },
+    {
+      "district": "Sibsagar",
+      "rainfall_mm": 904.1
+    },
+    {
+      "district": "Sonitpur",
+      "rainfall_mm": 693.4
+    },
+    {
+      "district": "South Salmara",
+      "rainfall_mm": 780.3
+    },
+    {
+      "district": "Sribhumi",
+      "rainfall_mm": 796.2
+    },
+    {
+      "district": "Tamulpur",
+      "rainfall_mm": 991.3
+    },
+    {
+      "district": "Tinsukia",
+      "rainfall_mm": 1755.6
+    },
+    {
+      "district": "Udalguri",
+      "rainfall_mm": 714.6
+    },
+    {
+      "district": "West Karbi Anglong",
+      "rainfall_mm": 873.4
+    },
+    {
+      "district": "East Garo Hills",
+      "rainfall_mm": 1009.6
+    }
+  ],
+  "Meghalaya": [
+    {
+      "district": "East Jaintia Hills",
+      "rainfall_mm": 572.3
+    },
+    {
+      "district": "East Khasi Hills",
+      "rainfall_mm": 1385.6
+    },
+    {
+      "district": "North Garo Hills",
+      "rainfall_mm": 1353.4
+    },
+    {
+      "district": "Ri-Bhoi",
+      "rainfall_mm": 1725.7
+    },
+    {
+      "district": "South Garo Hills",
+      "rainfall_mm": 2848.4
+    },
+    {
+      "district": "South West Garo Hills",
+      "rainfall_mm": 708.4
+    },
+    {
+      "district": "South West Khasi Hills",
+      "rainfall_mm": 856.2
+    },
+    {
+      "district": "West Garo Hills",
+      "rainfall_mm": 1655.0
+    },
+    {
+      "district": "West Jaintia Hills",
+      "rainfall_mm": 406.0
+    },
+    {
+      "district": "West Khasi Hills",
+      "rainfall_mm": 2877.0
+    }
+  ],
+  "Nagaland": [
+    {
+      "district": "Dimapur",
+      "rainfall_mm": 765.7
+    },
+    {
+      "district": "Kiphire",
+      "rainfall_mm": 1014.6
+    },
+    {
+      "district": "Kohima",
+      "rainfall_mm": 1109.1
+    },
+    {
+      "district": "Longleng",
+      "rainfall_mm": 1111.2
+    },
+    {
+      "district": "Mokokchung",
+      "rainfall_mm": 944.5
+    },
+    {
+      "district": "Mon",
+      "rainfall_mm": 535.8
+    },
+    {
+      "district": "Paren",
+      "rainfall_mm": 1209.9
+    },
+    {
+      "district": "Phek",
+      "rainfall_mm": 1483.9
+    },
+    {
+      "district": "Tuensang",
+      "rainfall_mm": 1306.0
+    },
+    {
+      "district": "Wokha",
+      "rainfall_mm": 832.3
+    },
+    {
+      "district": "Zunheboto",
+      "rainfall_mm": 871.3
+    }
+  ],
+  "Manipur": [
+    {
+      "district": "Bishnupur",
+      "rainfall_mm": 850.8
+    },
+    {
+      "district": "Chandel",
+      "rainfall_mm": 879.7
+    },
+    {
+      "district": "Churachandpur",
+      "rainfall_mm": 756.9
+    },
+    {
+      "district": "Imphal East",
+      "rainfall_mm": 941.1
+    },
+    {
+      "district": "Imphal West",
+      "rainfall_mm": 1280.1
+    },
+    {
+      "district": "Senapati",
+      "rainfall_mm": 898.0
+    },
+    {
+      "district": "Tamenglong",
+      "rainfall_mm": 1633.8
+    },
+    {
+      "district": "Thoubal",
+      "rainfall_mm": 638.1
+    },
+    {
+      "district": "Ukhrul",
+      "rainfall_mm": 932.0
+    }
+  ],
+  "Mizoram": [
+    {
+      "district": "Aizwal",
+      "rainfall_mm": 1369.7
+    },
+    {
+      "district": "Champhai",
+      "rainfall_mm": 1556.0
+    },
+    {
+      "district": "Kolasib",
+      "rainfall_mm": 904.0
+    },
+    {
+      "district": "Lawngtlai",
+      "rainfall_mm": 1800.1
+    },
+    {
+      "district": "Lunglei",
+      "rainfall_mm": 1448.8
+    },
+    {
+      "district": "Mamit",
+      "rainfall_mm": 1592.1
+    },
+    {
+      "district": "Saiha",
+      "rainfall_mm": 1158.5
+    },
+    {
+      "district": "Serchhip",
+      "rainfall_mm": 1293.3
+    }
+  ],
+  "Tripura": [
+    {
+      "district": "Dhalai",
+      "rainfall_mm": 1135.1
+    },
+    {
+      "district": "Gomati",
+      "rainfall_mm": 1266.9
+    },
+    {
+      "district": "Khowai",
+      "rainfall_mm": 1103.1
+    },
+    {
+      "district": "North Tripura",
+      "rainfall_mm": 1348.4
+    },
+    {
+      "district": "Sipahjala",
+      "rainfall_mm": 1054.7
+    },
+    {
+      "district": "South Tripura",
+      "rainfall_mm": 1844.1
+    },
+    {
+      "district": "Linakoti",
+      "rainfall_mm": 1160.3
+    },
+    {
+      "district": "West Tripura",
+      "rainfall_mm": 1309.1
+    }
+  ],
+  "Sikkim": [
+    {
+      "district": "Gangtok",
+      "rainfall_mm": 1454.6
+    },
+    {
+      "district": "Gyalshing",
+      "rainfall_mm": 1321.6
+    },
+    {
+      "district": "Mangan",
+      "rainfall_mm": 1670.0
+    },
+    {
+      "district": "Namchi",
+      "rainfall_mm": 1230.2
+    },
+    {
+      "district": "Pakyong",
+      "rainfall_mm": 1163.9
+    },
+    {
+      "district": "Soreng",
+      "rainfall_mm": 2220.6
+    }
+  ],
+  "West Bengal": [
+    {
+      "district": "Alipurduar",
+      "rainfall_mm": 1257.1
+    },
+    {
+      "district": "Cooch Behar",
+      "rainfall_mm": 1037.0
+    },
+    {
+      "district": "Darjeeling",
+      "rainfall_mm": 1226.4
+    },
+    {
+      "district": "Jalpaiguri",
+      "rainfall_mm": 2185.2
+    },
+    {
+      "district": "Kalimpong",
+      "rainfall_mm": 1790.3
+    },
+    {
+      "district": "Malda",
+      "rainfall_mm": 1810.4
+    },
+    {
+      "district": "North Dinajpur",
+      "rainfall_mm": 2012.6
+    },
+    {
+      "district": "South Dinajpur",
+      "rainfall_mm": 1942.8
+    },
+    {
+      "district": "Gangetic West Bengal",
+      "rainfall_mm": 878.9
+    },
+    {
+      "district": "Bankura",
+      "rainfall_mm": 754.7
+    },
+    {
+      "district": "East Midnapore",
+      "rainfall_mm": 972.9
+    },
+    {
+      "district": "Birbhum",
+      "rainfall_mm": 1136.8
+    },
+    {
+      "district": "Hooghly",
+      "rainfall_mm": 1495.4
+    },
+    {
+      "district": "Howrah",
+      "rainfall_mm": 1056.9
+    },
+    {
+      "district": "Jhargram",
+      "rainfall_mm": 1043.6
+    },
+    {
+      "district": "Kolkata",
+      "rainfall_mm": 802.9
+    },
+    {
+      "district": "Murshidabad",
+      "rainfall_mm": 1315.5
+    },
+    {
+      "district": "Nadia",
+      "rainfall_mm": 958.2
+    },
+    {
+      "district": "North 24 Parganas",
+      "rainfall_mm": 1317.9
+    },
+    {
+      "district": "Paschim Bardhaman",
+      "rainfall_mm": 867.7
+    },
+    {
+      "district": "Purba Bardhaman",
+      "rainfall_mm": 802.0
+    },
+    {
+      "district": "Purulia",
+      "rainfall_mm": 1241.1
+    },
+    {
+      "district": "West Midnapore",
+      "rainfall_mm": 1235.4
+    },
+    {
+      "district": "South 24 Parganas",
+      "rainfall_mm": 1329.9
+    }
+  ],
+  "Odisha": [
+    {
+      "district": "Angul",
+      "rainfall_mm": 1004.9
+    },
+    {
+      "district": "Balasore",
+      "rainfall_mm": 1001.1
+    },
+    {
+      "district": "Bargarh",
+      "rainfall_mm": 849.1
+    },
+    {
+      "district": "Bhadrak",
+      "rainfall_mm": 1056.8
+    },
+    {
+      "district": "Bolangir",
+      "rainfall_mm": 1000.9
+    },
+    {
+      "district": "Boudhgarh",
+      "rainfall_mm": 874.4
+    },
+    {
+      "district": "Cuttack",
+      "rainfall_mm": 728.4
+    },
+    {
+      "district": "Deogarh",
+      "rainfall_mm": 918.5
+    },
+    {
+      "district": "Dhenkanal",
+      "rainfall_mm": 917.0
+    },
+    {
+      "district": "Gajapati",
+      "rainfall_mm": 1293.8
+    },
+    {
+      "district": "Ganjam",
+      "rainfall_mm": 931.2
+    },
+    {
+      "district": "Jagatsinghpur",
+      "rainfall_mm": 634.9
+    },
+    {
+      "district": "Jajpur",
+      "rainfall_mm": 620.9
+    },
+    {
+      "district": "Jharsuguda",
+      "rainfall_mm": 773.8
+    },
+    {
+      "district": "Kalahandi",
+      "rainfall_mm": 947.9
+    },
+    {
+      "district": "Kandhamal",
+      "rainfall_mm": 1294.3
+    },
+    {
+      "district": "Kendrapara",
+      "rainfall_mm": 870.3
+    },
+    {
+      "district": "Keonjhargarh",
+      "rainfall_mm": 930.1
+    },
+    {
+      "district": "Khurda",
+      "rainfall_mm": 986.1
+    },
+    {
+      "district": "Koraput",
+      "rainfall_mm": 1282.8
+    },
+    {
+      "district": "Malkangiri",
+      "rainfall_mm": 762.5
+    },
+    {
+      "district": "Mayurbhanj",
+      "rainfall_mm": 1429.9
+    },
+    {
+      "district": "Inawapara",
+      "rainfall_mm": 1181.3
+    },
+    {
+      "district": "Nawarangpur",
+      "rainfall_mm": 1310.2
+    },
+    {
+      "district": "Nayagarh",
+      "rainfall_mm": 784.6
+    },
+    {
+      "district": "Purs",
+      "rainfall_mm": 985.3
+    },
+    {
+      "district": "Rayagada",
+      "rainfall_mm": 821.0
+    },
+    {
+      "district": "Sambalpur",
+      "rainfall_mm": 623.1
+    },
+    {
+      "district": "Sonepur",
+      "rainfall_mm": 756.0
+    },
+    {
+      "district": "Sundargarh",
+      "rainfall_mm": 1071.5
+    }
+  ],
+  "Jharkhand": [
+    {
+      "district": "Bokaro",
+      "rainfall_mm": 1022.4
+    },
+    {
+      "district": "Chatra",
+      "rainfall_mm": 1313.1
+    },
+    {
+      "district": "Deoghar",
+      "rainfall_mm": 1101.8
+    },
+    {
+      "district": "Dhanbad",
+      "rainfall_mm": 966.1
+    },
+    {
+      "district": "Dumka",
+      "rainfall_mm": 946.3
+    },
+    {
+      "district": "East Singbhum",
+      "rainfall_mm": 772.8
+    },
+    {
+      "district": "Garhwa",
+      "rainfall_mm": 1278.9
+    },
+    {
+      "district": "Giridih",
+      "rainfall_mm": 1147.0
+    },
+    {
+      "district": "Godda",
+      "rainfall_mm": 1578.4
+    },
+    {
+      "district": "Gumla",
+      "rainfall_mm": 767.9
+    },
+    {
+      "district": "Hazaribag",
+      "rainfall_mm": 978.7
+    },
+    {
+      "district": "Jamtara",
+      "rainfall_mm": 719.6
+    },
+    {
+      "district": "Khunti",
+      "rainfall_mm": 999.6
+    },
+    {
+      "district": "Koderma",
+      "rainfall_mm": 918.6
+    },
+    {
+      "district": "Latehar",
+      "rainfall_mm": 1196.6
+    },
+    {
+      "district": "Lohardaga",
+      "rainfall_mm": 1267.6
+    },
+    {
+      "district": "Pakur",
+      "rainfall_mm": 860.9
+    },
+    {
+      "district": "Palamu",
+      "rainfall_mm": 1351.0
+    },
+    {
+      "district": "Ramgarh",
+      "rainfall_mm": 994.4
+    },
+    {
+      "district": "Ranchi",
+      "rainfall_mm": 766.2
+    },
+    {
+      "district": "Sahibganj",
+      "rainfall_mm": 870.2
+    },
+    {
+      "district": "Seraikela-Kharsawan",
+      "rainfall_mm": 1164.4
+    },
+    {
+      "district": "Simdega",
+      "rainfall_mm": 1425.0
+    },
+    {
+      "district": "West Singbhum",
+      "rainfall_mm": 971.9
+    }
+  ],
+  "Bihar": [
+    {
+      "district": "Araria",
+      "rainfall_mm": 1414.6
+    },
+    {
+      "district": "Arwal",
+      "rainfall_mm": 1200.2
+    },
+    {
+      "district": "Aurangabad",
+      "rainfall_mm": 1209.6
+    },
+    {
+      "district": "Banka",
+      "rainfall_mm": 622.6
+    },
+    {
+      "district": "Begusarai",
+      "rainfall_mm": 752.2
+    },
+    {
+      "district": "Bhabua",
+      "rainfall_mm": 486.0
+    },
+    {
+      "district": "Bhagalpur",
+      "rainfall_mm": 783.6
+    },
+    {
+      "district": "Bhojpur",
+      "rainfall_mm": 715.3
+    },
+    {
+      "district": "Darbhanga",
+      "rainfall_mm": 733.3
+    },
+    {
+      "district": "Buxar",
+      "rainfall_mm": 579.0
+    },
+    {
+      "district": "East Champaran",
+      "rainfall_mm": 560.9
+    },
+    {
+      "district": "Gaya",
+      "rainfall_mm": 503.8
+    },
+    {
+      "district": "Gopalganj",
+      "rainfall_mm": 559.5
+    },
+    {
+      "district": "Jahanabad",
+      "rainfall_mm": 554.3
+    },
+    {
+      "district": "Jamui",
+      "rainfall_mm": 431.6
+    },
+    {
+      "district": "Katihar",
+      "rainfall_mm": 505.9
+    },
+    {
+      "district": "Khagaria",
+      "rainfall_mm": 745.8
+    },
+    {
+      "district": "Kishanganj",
+      "rainfall_mm": 604.0
+    },
+    {
+      "district": "Lakhisarai",
+      "rainfall_mm": 777.6
+    },
+    {
+      "district": "Madhepura",
+      "rainfall_mm": 1073.2
+    },
+    {
+      "district": "Madhubani",
+      "rainfall_mm": 684.8
+    },
+    {
+      "district": "Monghyr",
+      "rainfall_mm": 440.0
+    },
+    {
+      "district": "Muzaffarpur",
+      "rainfall_mm": 484.0
+    },
+    {
+      "district": "Inalanda",
+      "rainfall_mm": 612.6
+    },
+    {
+      "district": "Nawada",
+      "rainfall_mm": 409.3
+    },
+    {
+      "district": "Patna",
+      "rainfall_mm": 733.6
+    },
+    {
+      "district": "Purnea",
+      "rainfall_mm": 752.7
+    },
+    {
+      "district": "Rohtas",
+      "rainfall_mm": 790.4
+    },
+    {
+      "district": "Saharsa",
+      "rainfall_mm": 604.9
+    },
+    {
+      "district": "Samastipur",
+      "rainfall_mm": 646.2
+    },
+    {
+      "district": "Saran",
+      "rainfall_mm": 432.4
+    },
+    {
+      "district": "Sheikhpura",
+      "rainfall_mm": 584.0
+    },
+    {
+      "district": "Sheohar",
+      "rainfall_mm": 444.6
+    },
+    {
+      "district": "Sitamarhi",
+      "rainfall_mm": 762.5
+    },
+    {
+      "district": "Siwan",
+      "rainfall_mm": 559.4
+    },
+    {
+      "district": "Supaul",
+      "rainfall_mm": 393.7
+    },
+    {
+      "district": "Vaishali",
+      "rainfall_mm": 602.5
+    },
+    {
+      "district": "West Champaran",
+      "rainfall_mm": 474.9
+    }
+  ],
+  "Uttar Pradesh": [
+    {
+      "district": "East Uttar Pradesh",
+      "rainfall_mm": 796.3
+    },
+    {
+      "district": "Ambedkar Nagar",
+      "rainfall_mm": 608.3
+    },
+    {
+      "district": "Amethi",
+      "rainfall_mm": 658.4
+    },
+    {
+      "district": "Ayodhya",
+      "rainfall_mm": 610.9
+    },
+    {
+      "district": "Azamgarh",
+      "rainfall_mm": 430.7
+    },
+    {
+      "district": "Bahraich",
+      "rainfall_mm": 468.1
+    },
+    {
+      "district": "Ballia",
+      "rainfall_mm": 753.9
+    },
+    {
+      "district": "Balrampur",
+      "rainfall_mm": 431.0
+    },
+    {
+      "district": "Banda",
+      "rainfall_mm": 678.3
+    },
+    {
+      "district": "Barabanki",
+      "rainfall_mm": 472.6
+    },
+    {
+      "district": "Basti",
+      "rainfall_mm": 709.5
+    },
+    {
+      "district": "Bhadohi",
+      "rainfall_mm": 1027.8
+    },
+    {
+      "district": "Chandauli",
+      "rainfall_mm": 869.8
+    },
+    {
+      "district": "Chitrakoot",
+      "rainfall_mm": 579.0
+    },
+    {
+      "district": "Deoria",
+      "rainfall_mm": 528.6
+    },
+    {
+      "district": "Farrukhabad",
+      "rainfall_mm": 356.5
+    },
+    {
+      "district": "Fatehpur",
+      "rainfall_mm": 1012.7
+    },
+    {
+      "district": "Ghazipur",
+      "rainfall_mm": 77.7
+    },
+    {
+      "district": "Gonda",
+      "rainfall_mm": 536.5
+    },
+    {
+      "district": "Gorakhpur",
+      "rainfall_mm": 481.0
+    },
+    {
+      "district": "Hardoi",
+      "rainfall_mm": 549.8
+    },
+    {
+      "district": "Jaunpur",
+      "rainfall_mm": 661.0
+    },
+    {
+      "district": "Kannauj",
+      "rainfall_mm": 620.6
+    },
+    {
+      "district": "Kanpur City",
+      "rainfall_mm": 516.9
+    },
+    {
+      "district": "Kanpur Dehat",
+      "rainfall_mm": 372.3
+    },
+    {
+      "district": "Kaushambi",
+      "rainfall_mm": 759.2
+    },
+    {
+      "district": "Kheri",
+      "rainfall_mm": 693.2
+    },
+    {
+      "district": "Kushi Nagar",
+      "rainfall_mm": 337.4
+    },
+    {
+      "district": "Lucknow",
+      "rainfall_mm": 377.6
+    },
+    {
+      "district": "Maharajganj",
+      "rainfall_mm": 920.2
+    },
+    {
+      "district": "Mau",
+      "rainfall_mm": 239.5
+    },
+    {
+      "district": "Mirzapur",
+      "rainfall_mm": 601.9
+    },
+    {
+      "district": "Pratapgarh",
+      "rainfall_mm": 622.9
+    },
+    {
+      "district": "Prayagraj",
+      "rainfall_mm": 328.7
+    },
+    {
+      "district": "Rae Bareilly",
+      "rainfall_mm": 674.3
+    },
+    {
+      "district": "Sant Kabir Nagar",
+      "rainfall_mm": 782.8
+    },
+    {
+      "district": "Shrawasti Nagar",
+      "rainfall_mm": 693.5
+    },
+    {
+      "district": "Siddharth Nagar",
+      "rainfall_mm": 323.0
+    },
+    {
+      "district": "Sitapur",
+      "rainfall_mm": 418.1
+    },
+    {
+      "district": "Sonbhadra",
+      "rainfall_mm": 704.0
+    },
+    {
+      "district": "Sultanpur",
+      "rainfall_mm": 608.7
+    },
+    {
+      "district": "Junnao",
+      "rainfall_mm": 524.6
+    },
+    {
+      "district": "Varanasi",
+      "rainfall_mm": 903.4
+    },
+    {
+      "district": "West Uttar Pradesh",
+      "rainfall_mm": 619.3
+    },
+    {
+      "district": "Agra",
+      "rainfall_mm": 445.6
+    },
+    {
+      "district": "Aligarh",
+      "rainfall_mm": 893.9
+    },
+    {
+      "district": "Amroha",
+      "rainfall_mm": 657.4
+    },
+    {
+      "district": "Auraiya",
+      "rainfall_mm": 652.8
+    },
+    {
+      "district": "Badaun",
+      "rainfall_mm": 590.0
+    },
+    {
+      "district": "Baghpat",
+      "rainfall_mm": 623.8
+    },
+    {
+      "district": "Bareilly",
+      "rainfall_mm": 692.3
+    },
+    {
+      "district": "Bijnor",
+      "rainfall_mm": 838.6
+    },
+    {
+      "district": "Bulandshahar",
+      "rainfall_mm": 1219.0
+    },
+    {
+      "district": "Etah",
+      "rainfall_mm": 520.6
+    },
+    {
+      "district": "Etawah",
+      "rainfall_mm": 870.5
+    },
+    {
+      "district": "Firozabad",
+      "rainfall_mm": 557.4
+    },
+    {
+      "district": "Gautam Buddha Nagar",
+      "rainfall_mm": 834.1
+    },
+    {
+      "district": "Ghaziabad",
+      "rainfall_mm": 205.2
+    },
+    {
+      "district": "Hamirpur",
+      "rainfall_mm": 216.7
+    },
+    {
+      "district": "Hapur",
+      "rainfall_mm": 995.2
+    },
+    {
+      "district": "Hathras",
+      "rainfall_mm": 361.3
+    },
+    {
+      "district": "Jalaun",
+      "rainfall_mm": 782.0
+    },
+    {
+      "district": "Jhansi",
+      "rainfall_mm": 647.9
+    },
+    {
+      "district": "Kasganj",
+      "rainfall_mm": 647.0
+    },
+    {
+      "district": "Lalitpur",
+      "rainfall_mm": 777.3
+    },
+    {
+      "district": "Mahoba",
+      "rainfall_mm": 1122.8
+    },
+    {
+      "district": "Mainpuri",
+      "rainfall_mm": 839.2
+    },
+    {
+      "district": "Mathura",
+      "rainfall_mm": 519.6
+    },
+    {
+      "district": "Meerut",
+      "rainfall_mm": 558.2
+    },
+    {
+      "district": "Moradabad",
+      "rainfall_mm": 895.8
+    },
+    {
+      "district": "Muzaffarnagar",
+      "rainfall_mm": 863.0
+    },
+    {
+      "district": "Pilibhit",
+      "rainfall_mm": 894.9
+    },
+    {
+      "district": "Rampur",
+      "rainfall_mm": 310.2
+    },
+    {
+      "district": "Saharanpur",
+      "rainfall_mm": 621.9
+    },
+    {
+      "district": "Sambhal",
+      "rainfall_mm": 852.4
+    },
+    {
+      "district": "Shahjahanpur",
+      "rainfall_mm": 1015.3
+    },
+    {
+      "district": "Shamli",
+      "rainfall_mm": 535.2
+    }
+  ],
+  "Uttrakhand": [
+    {
+      "district": "Almora",
+      "rainfall_mm": 281.7
+    },
+    {
+      "district": "Bageshwar",
+      "rainfall_mm": 1343.2
+    },
+    {
+      "district": "Chamoli",
+      "rainfall_mm": 947.8
+    },
+    {
+      "district": "Champawat",
+      "rainfall_mm": 2515.1
+    },
+    {
+      "district": "Dehradun",
+      "rainfall_mm": 1303.2
+    },
+    {
+      "district": "Garhwal Paluri",
+      "rainfall_mm": 1199.2
+    },
+    {
+      "district": "Garhwal Tehri",
+      "rainfall_mm": 1839.2
+    },
+    {
+      "district": "Hardwar",
+      "rainfall_mm": 857.7
+    },
+    {
+      "district": "Nainital",
+      "rainfall_mm": 1384.9
+    },
+    {
+      "district": "Pithoragarh",
+      "rainfall_mm": 1393.2
+    },
+    {
+      "district": "Rudraprayag",
+      "rainfall_mm": 1360.4
+    },
+    {
+      "district": "Judham Singh Nagar",
+      "rainfall_mm": 1386.9
+    },
+    {
+      "district": "Uttarkashi",
+      "rainfall_mm": 1396.8
+    }
+  ],
+  "Haryana": [
+    {
+      "district": "Ambala",
+      "rainfall_mm": 1307.1
+    },
+    {
+      "district": "Bhiwani",
+      "rainfall_mm": 1277.1
+    },
+    {
+      "district": "Charkhi Dadri",
+      "rainfall_mm": 569.3
+    },
+    {
+      "district": "Faridabad",
+      "rainfall_mm": 564.9
+    },
+    {
+      "district": "Fatehabad",
+      "rainfall_mm": 665.5
+    },
+    {
+      "district": "Gurgaon",
+      "rainfall_mm": 370.4
+    },
+    {
+      "district": "Hisar",
+      "rainfall_mm": 539.7
+    },
+    {
+      "district": "Jhajjar",
+      "rainfall_mm": 558.1
+    },
+    {
+      "district": "Jind",
+      "rainfall_mm": 522.9
+    },
+    {
+      "district": "Kaithal",
+      "rainfall_mm": 762.6
+    },
+    {
+      "district": "Karnal",
+      "rainfall_mm": 634.3
+    },
+    {
+      "district": "Kurukshetra",
+      "rainfall_mm": 682.2
+    },
+    {
+      "district": "Mahendragarh",
+      "rainfall_mm": 626.6
+    },
+    {
+      "district": "Nuh",
+      "rainfall_mm": 346.6
+    },
+    {
+      "district": "Palwal",
+      "rainfall_mm": 556.6
+    },
+    {
+      "district": "Panchkuila",
+      "rainfall_mm": 1081.8
+    },
+    {
+      "district": "Panipat",
+      "rainfall_mm": 945.3
+    },
+    {
+      "district": "Rewari",
+      "rainfall_mm": 851.4
+    },
+    {
+      "district": "Rohtak",
+      "rainfall_mm": 609.4
+    },
+    {
+      "district": "Sirsa",
+      "rainfall_mm": 880.7
+    },
+    {
+      "district": "Sonepat",
+      "rainfall_mm": 543.3
+    },
+    {
+      "district": "Yamuna Nagar",
+      "rainfall_mm": 792.4
+    }
+  ],
+  "Delhi": [
+    {
+      "district": "Central Delhi",
+      "rainfall_mm": 787.1
+    },
+    {
+      "district": "East Delhi",
+      "rainfall_mm": 617.8
+    },
+    {
+      "district": "New Delhi",
+      "rainfall_mm": 617.7
+    },
+    {
+      "district": "North Delhi",
+      "rainfall_mm": 651.9
+    },
+    {
+      "district": "North East Delhi",
+      "rainfall_mm": 640.7
+    },
+    {
+      "district": "North West Delhi",
+      "rainfall_mm": 289.6
+    },
+    {
+      "district": "South Delhi",
+      "rainfall_mm": 437.5
+    },
+    {
+      "district": "South East Delhi",
+      "rainfall_mm": 516.4
+    },
+    {
+      "district": "South West Delhi",
+      "rainfall_mm": 279.9
+    },
+    {
+      "district": "West Delhi",
+      "rainfall_mm": 396.6
+    }
+  ],
+  "Punjab": [
+    {
+      "district": "Amritsar",
+      "rainfall_mm": 1110.6
+    },
+    {
+      "district": "Barnala",
+      "rainfall_mm": 667.7
+    },
+    {
+      "district": "Bhatinda",
+      "rainfall_mm": 902.6
+    },
+    {
+      "district": "Faridkot",
+      "rainfall_mm": 343.3
+    },
+    {
+      "district": "Fatehgarh Sahib",
+      "rainfall_mm": 800.5
+    },
+    {
+      "district": "Fazilka",
+      "rainfall_mm": 401.0
+    },
+    {
+      "district": "Ferozepur",
+      "rainfall_mm": 517.4
+    },
+    {
+      "district": "Gurdaspur",
+      "rainfall_mm": 368.0
+    },
+    {
+      "district": "Hoshiarpur",
+      "rainfall_mm": 1582.6
+    },
+    {
+      "district": "Jalandhar",
+      "rainfall_mm": 545.3
+    },
+    {
+      "district": "Kapurthala",
+      "rainfall_mm": 1055.2
+    },
+    {
+      "district": "Ludhiana",
+      "rainfall_mm": 600.3
+    },
+    {
+      "district": "Mansa",
+      "rainfall_mm": 484.3
+    },
+    {
+      "district": "Moga",
+      "rainfall_mm": 785.3
+    },
+    {
+      "district": "Muktsar",
+      "rainfall_mm": 660.8
+    },
+    {
+      "district": "Pathankot",
+      "rainfall_mm": 991.1
+    },
+    {
+      "district": "Patiala",
+      "rainfall_mm": 1336.0
+    },
+    {
+      "district": "Rupnagar",
+      "rainfall_mm": 1061.9
+    },
+    {
+      "district": "Sangrur",
+      "rainfall_mm": 1461.0
+    },
+    {
+      "district": "Sas Nagar (Mohali)",
+      "rainfall_mm": 1820.5
+    },
+    {
+      "district": "Sbs Nagar",
+      "rainfall_mm": 286.5
+    },
+    {
+      "district": "Himachal Pradesh",
+      "rainfall_mm": 1047.5
+    },
+    {
+      "district": "Tarn Taran",
+      "rainfall_mm": 288.4
+    }
+  ],
+  "Himachal Pradesh": [
+    {
+      "district": "Bilaspur",
+      "rainfall_mm": 1863.8
+    },
+    {
+      "district": "Chamba",
+      "rainfall_mm": 1201.0
+    },
+    {
+      "district": "Hamirpur",
+      "rainfall_mm": 1581.0
+    },
+    {
+      "district": "Kangra",
+      "rainfall_mm": 1406.3
+    },
+    {
+      "district": "Kinnair",
+      "rainfall_mm": 1494.3
+    },
+    {
+      "district": "Kullu",
+      "rainfall_mm": 702.2
+    },
+    {
+      "district": "Lahaul & Spiti",
+      "rainfall_mm": 702.2
+    },
+    {
+      "district": "Mandi",
+      "rainfall_mm": 379.8
+    },
+    {
+      "district": "Shimla",
+      "rainfall_mm": 192.4
+    },
+    {
+      "district": "Sirmaur",
+      "rainfall_mm": 171.3
+    },
+    {
+      "district": "Solan",
+      "rainfall_mm": 193.4
+    },
+    {
+      "district": "Una",
+      "rainfall_mm": 887.4
+    }
+  ],
+  "Jammu And Kashmir": [
+    {
+      "district": "Anantnag",
+      "rainfall_mm": 260.9
+    },
+    {
+      "district": "Badgam",
+      "rainfall_mm": 1116.9
+    },
+    {
+      "district": "Bandipore",
+      "rainfall_mm": 1270.5
+    },
+    {
+      "district": "Baramula",
+      "rainfall_mm": 309.5
+    },
+    {
+      "district": "Doda",
+      "rainfall_mm": 314.9
+    },
+    {
+      "district": "Ganderbal",
+      "rainfall_mm": 185.1
+    },
+    {
+      "district": "Jammu",
+      "rainfall_mm": 600.5
+    },
+    {
+      "district": "Kathia",
+      "rainfall_mm": 230.4
+    },
+    {
+      "district": "Kistwar",
+      "rainfall_mm": 1104.8
+    },
+    {
+      "district": "Kulgam",
+      "rainfall_mm": 699.3
+    },
+    {
+      "district": "Kupwara",
+      "rainfall_mm": 2418.3
+    },
+    {
+      "district": "Poonch",
+      "rainfall_mm": 1268.5
+    },
+    {
+      "district": "Pulwama",
+      "rainfall_mm": 119.4
+    },
+    {
+      "district": "Rajouri",
+      "rainfall_mm": 287.8
+    },
+    {
+      "district": "Ramban",
+      "rainfall_mm": 1817.1
+    },
+    {
+      "district": "Reasi",
+      "rainfall_mm": 98.6
+    },
+    {
+      "district": "Samba",
+      "rainfall_mm": 448.0
+    },
+    {
+      "district": "Shopian",
+      "rainfall_mm": 701.7
+    },
+    {
+      "district": "Srinagar",
+      "rainfall_mm": 987.0
+    },
+    {
+      "district": "Udhampur",
+      "rainfall_mm": 858.8
+    }
+  ],
+  "Leh And Ladakh": [
+    {
+      "district": "Kargil",
+      "rainfall_mm": 725.7
+    },
+    {
+      "district": "Ladakh (Leh)",
+      "rainfall_mm": 1068.6
+    }
+  ],
+  "Rajasthan": [
+    {
+      "district": "East Rajasthan",
+      "rainfall_mm": 1581.9
+    },
+    {
+      "district": "Ajmer",
+      "rainfall_mm": 779.3
+    },
+    {
+      "district": "Alwar",
+      "rainfall_mm": 998.7
+    },
+    {
+      "district": "Banswara",
+      "rainfall_mm": 1231.9
+    },
+    {
+      "district": "Baran",
+      "rainfall_mm": 846.2
+    },
+    {
+      "district": "Bharatpur",
+      "rainfall_mm": 1240.2
+    },
+    {
+      "district": "Bhilwara",
+      "rainfall_mm": 1124.2
+    },
+    {
+      "district": "Bundi",
+      "rainfall_mm": 838.8
+    },
+    {
+      "district": "Chittorgarh",
+      "rainfall_mm": 910.7
+    },
+    {
+      "district": "Dausa",
+      "rainfall_mm": 1131.1
+    },
+    {
+      "district": "Dholpur",
+      "rainfall_mm": 677.3
+    },
+    {
+      "district": "Dungarpur",
+      "rainfall_mm": 1073.7
+    },
+    {
+      "district": "Jaipur",
+      "rainfall_mm": 1214.5
+    },
+    {
+      "district": "Jhalawar",
+      "rainfall_mm": 1162.0
+    },
+    {
+      "district": "Jhunjhunu",
+      "rainfall_mm": 815.9
+    },
+    {
+      "district": "Karauli",
+      "rainfall_mm": 1316.4
+    },
+    {
+      "district": "Kota",
+      "rainfall_mm": 794.9
+    },
+    {
+      "district": "Pratapgarh",
+      "rainfall_mm": 1072.0
+    },
+    {
+      "district": "Rajsamand",
+      "rainfall_mm": 1147.9
+    },
+    {
+      "district": "Sawai Madhopur",
+      "rainfall_mm": 819.2
+    },
+    {
+      "district": "Sikar",
+      "rainfall_mm": 474.5
+    },
+    {
+      "district": "Sirohi",
+      "rainfall_mm": 384.7
+    },
+    {
+      "district": "Tonk",
+      "rainfall_mm": 382.3
+    },
+    {
+      "district": "Udaipur",
+      "rainfall_mm": 628.9
+    },
+    {
+      "district": "Barmer",
+      "rainfall_mm": 574.7
+    },
+    {
+      "district": "Bikaner",
+      "rainfall_mm": 222.2
+    },
+    {
+      "district": "Churu",
+      "rainfall_mm": 765.5
+    },
+    {
+      "district": "Hanumangarh",
+      "rainfall_mm": 485.7
+    },
+    {
+      "district": "Jaisalmer",
+      "rainfall_mm": 724.0
+    },
+    {
+      "district": "Jalore",
+      "rainfall_mm": 823.2
+    },
+    {
+      "district": "Jodhpur",
+      "rainfall_mm": 451.8
+    },
+    {
+      "district": "Nagaur",
+      "rainfall_mm": 1070.3
+    },
+    {
+      "district": "Pall",
+      "rainfall_mm": 1141.2
+    },
+    {
+      "district": "Sri Ganganagar",
+      "rainfall_mm": 976.8
+    }
+  ],
+  "Madhya Pradesh": [
+    {
+      "district": "Anuppur",
+      "rainfall_mm": 1175.9
+    },
+    {
+      "district": "Balaghat",
+      "rainfall_mm": 1175.9
+    },
+    {
+      "district": "Chhatarpur",
+      "rainfall_mm": 1287.2
+    },
+    {
+      "district": "Chhindwara",
+      "rainfall_mm": 1000.8
+    },
+    {
+      "district": "Damoh",
+      "rainfall_mm": 1051.7
+    },
+    {
+      "district": "Dindori",
+      "rainfall_mm": 1203.4
+    },
+    {
+      "district": "Jabalpur",
+      "rainfall_mm": 1105.5
+    },
+    {
+      "district": "Katni",
+      "rainfall_mm": 1027.9
+    },
+    {
+      "district": "Narsinghpur",
+      "rainfall_mm": 1480.0
+    },
+    {
+      "district": "Mandla",
+      "rainfall_mm": 1348.9
+    },
+    {
+      "district": "Niwari",
+      "rainfall_mm": 1271.0
+    },
+    {
+      "district": "Panna",
+      "rainfall_mm": 1142.8
+    },
+    {
+      "district": "Rewa",
+      "rainfall_mm": 957.2
+    },
+    {
+      "district": "Sagar",
+      "rainfall_mm": 1098.2
+    },
+    {
+      "district": "Satna",
+      "rainfall_mm": 990.3
+    },
+    {
+      "district": "Seoni",
+      "rainfall_mm": 1197.5
+    },
+    {
+      "district": "Shahdol",
+      "rainfall_mm": 998.3
+    },
+    {
+      "district": "Sidhi",
+      "rainfall_mm": 1186.2
+    },
+    {
+      "district": "Singrauli",
+      "rainfall_mm": 1103.3
+    },
+    {
+      "district": "Tikamgarh",
+      "rainfall_mm": 1323.3
+    },
+    {
+      "district": "Umaria",
+      "rainfall_mm": 1157.7
+    },
+    {
+      "district": "Jagar Malwa",
+      "rainfall_mm": 1015.9
+    },
+    {
+      "district": "Alirajpur",
+      "rainfall_mm": 937.8
+    },
+    {
+      "district": "Ashoknagar",
+      "rainfall_mm": 1134.8
+    },
+    {
+      "district": "Barwani",
+      "rainfall_mm": 1375.0
+    },
+    {
+      "district": "Betul",
+      "rainfall_mm": 693.9
+    },
+    {
+      "district": "Bhind",
+      "rainfall_mm": 863.3
+    },
+    {
+      "district": "Bhopal",
+      "rainfall_mm": 773.7
+    },
+    {
+      "district": "Burhanpur",
+      "rainfall_mm": 999.3
+    },
+    {
+      "district": "Datia",
+      "rainfall_mm": 666.8
+    },
+    {
+      "district": "Dewas",
+      "rainfall_mm": 1562.8
+    },
+    {
+      "district": "Dhar",
+      "rainfall_mm": 894.2
+    },
+    {
+      "district": "Guna",
+      "rainfall_mm": 1937.1
+    },
+    {
+      "district": "Gwalior",
+      "rainfall_mm": 1567.4
+    },
+    {
+      "district": "Harda",
+      "rainfall_mm": 900.5
+    },
+    {
+      "district": "Indore",
+      "rainfall_mm": 383.0
+    },
+    {
+      "district": "Jhabua",
+      "rainfall_mm": 950.2
+    },
+    {
+      "district": "Khandwa",
+      "rainfall_mm": 967.5
+    },
+    {
+      "district": "Khargone",
+      "rainfall_mm": 799.6
+    },
+    {
+      "district": "Mandsaur",
+      "rainfall_mm": 953.3
+    },
+    {
+      "district": "Morena",
+      "rainfall_mm": 826.9
+    },
+    {
+      "district": "Narmadapuram",
+      "rainfall_mm": 1776.4
+    },
+    {
+      "district": "Neemuch",
+      "rainfall_mm": 497.6
+    },
+    {
+      "district": "Raisen",
+      "rainfall_mm": 1623.2
+    },
+    {
+      "district": "Rajgarh",
+      "rainfall_mm": 980.9
+    },
+    {
+      "district": "Ratlam",
+      "rainfall_mm": 1135.4
+    },
+    {
+      "district": "Sehore",
+      "rainfall_mm": 789.1
+    },
+    {
+      "district": "Shajapur",
+      "rainfall_mm": 795.9
+    },
+    {
+      "district": "Sheopur",
+      "rainfall_mm": 674.4
+    },
+    {
+      "district": "Shivpuri",
+      "rainfall_mm": 671.8
+    },
+    {
+      "district": "Ujjain",
+      "rainfall_mm": 1035.8
+    },
+    {
+      "district": "Vidisha",
+      "rainfall_mm": 929.9
+    }
+  ],
+  "Gujarat": [
+    {
+      "district": "Anand",
+      "rainfall_mm": 704.0
+    },
+    {
+      "district": "Aravalli",
+      "rainfall_mm": 849.2
+    },
+    {
+      "district": "Banaskantha",
+      "rainfall_mm": 897.6
+    },
+    {
+      "district": "Bharuch",
+      "rainfall_mm": 668.2
+    },
+    {
+      "district": "Chhota Udepur",
+      "rainfall_mm": 1065.8
+    },
+    {
+      "district": "Dadara & Nagar Haveli",
+      "rainfall_mm": 1594.8
+    },
+    {
+      "district": "Dahod",
+      "rainfall_mm": 1379.0
+    },
+    {
+      "district": "Daman",
+      "rainfall_mm": 1265.9
+    },
+    {
+      "district": "Gandhinagar",
+      "rainfall_mm": 579.1
+    },
+    {
+      "district": "Dangs",
+      "rainfall_mm": 1170.5
+    },
+    {
+      "district": "Kheda",
+      "rainfall_mm": 986.7
+    },
+    {
+      "district": "Mahisagar",
+      "rainfall_mm": 928.0
+    },
+    {
+      "district": "Mehsana",
+      "rainfall_mm": 682.9
+    },
+    {
+      "district": "Narmada",
+      "rainfall_mm": 1030.3
+    },
+    {
+      "district": "Navsari",
+      "rainfall_mm": 823.6
+    },
+    {
+      "district": "Panchmahal",
+      "rainfall_mm": 1358.1
+    },
+    {
+      "district": "Patan",
+      "rainfall_mm": 766.6
+    },
+    {
+      "district": "Sabarkantha",
+      "rainfall_mm": 1024.7
+    },
+    {
+      "district": "Surat",
+      "rainfall_mm": 681.2
+    },
+    {
+      "district": "Tapi",
+      "rainfall_mm": 637.4
+    },
+    {
+      "district": "Vadodara",
+      "rainfall_mm": 504.4
+    },
+    {
+      "district": "Valsad",
+      "rainfall_mm": 1598.0
+    },
+    {
+      "district": "Amreli",
+      "rainfall_mm": 1653.0
+    },
+    {
+      "district": "Bhavnagar",
+      "rainfall_mm": 965.8
+    },
+    {
+      "district": "Botad",
+      "rainfall_mm": 904.1
+    },
+    {
+      "district": "Devbhoomi Dwarka",
+      "rainfall_mm": 693.4
+    },
+    {
+      "district": "Diu",
+      "rainfall_mm": 780.3
+    },
+    {
+      "district": "Gir Somnath",
+      "rainfall_mm": 796.2
+    },
+    {
+      "district": "Jamnagar",
+      "rainfall_mm": 991.3
+    },
+    {
+      "district": "Junagadh",
+      "rainfall_mm": 1755.6
+    },
+    {
+      "district": "Kutch",
+      "rainfall_mm": 714.6
+    },
+    {
+      "district": "Morbi",
+      "rainfall_mm": 873.4
+    },
+    {
+      "district": "Porbandar",
+      "rainfall_mm": 1009.6
+    },
+    {
+      "district": "Rajkot",
+      "rainfall_mm": 572.3
+    },
+    {
+      "district": "Surendranagar",
+      "rainfall_mm": 1385.6
+    }
+  ],
+  "Dadara Nagar & Haveli": [
+    {
+      "district": "Dadara & Nagar Haveli",
+      "rainfall_mm": 1353.4
+    }
+  ],
+  "Daman And Diu": [
+    {
+      "district": "Daman",
+      "rainfall_mm": 1725.7
+    },
+    {
+      "district": "Diu",
+      "rainfall_mm": 2848.4
+    }
+  ],
+  "Goa": [
+    {
+      "district": "North Goa",
+      "rainfall_mm": 708.4
+    },
+    {
+      "district": "South Goa",
+      "rainfall_mm": 856.2
+    }
+  ],
+  "Maharashtra": [
+    {
+      "district": "Mumbai Suburban",
+      "rainfall_mm": 1655.0
+    },
+    {
+      "district": "Mumbai City",
+      "rainfall_mm": 406.0
+    },
+    {
+      "district": "Palghar",
+      "rainfall_mm": 2877.0
+    },
+    {
+      "district": "Raigad",
+      "rainfall_mm": 765.7
+    },
+    {
+      "district": "Ratnagiri",
+      "rainfall_mm": 1014.6
+    },
+    {
+      "district": "Sindhudurg",
+      "rainfall_mm": 1109.1
+    },
+    {
+      "district": "Thane",
+      "rainfall_mm": 1111.2
+    },
+    {
+      "district": "Ahmednagar",
+      "rainfall_mm": 944.5
+    },
+    {
+      "district": "Dhule",
+      "rainfall_mm": 535.8
+    },
+    {
+      "district": "Jalgaon",
+      "rainfall_mm": 1209.9
+    },
+    {
+      "district": "Kolhapur",
+      "rainfall_mm": 1483.9
+    },
+    {
+      "district": "Nandurbar",
+      "rainfall_mm": 1306.0
+    },
+    {
+      "district": "Nashik",
+      "rainfall_mm": 832.3
+    },
+    {
+      "district": "Pune",
+      "rainfall_mm": 871.3
+    },
+    {
+      "district": "Sangli",
+      "rainfall_mm": 850.8
+    },
+    {
+      "district": "Satara",
+      "rainfall_mm": 879.7
+    },
+    {
+      "district": "Sholapur",
+      "rainfall_mm": 756.9
+    },
+    {
+      "district": "Beed",
+      "rainfall_mm": 941.1
+    },
+    {
+      "district": "Chh. Sambhajinagar",
+      "rainfall_mm": 1280.1
+    },
+    {
+      "district": "Dharashiv",
+      "rainfall_mm": 898.0
+    },
+    {
+      "district": "Hingoli",
+      "rainfall_mm": 1633.8
+    },
+    {
+      "district": "Jalna",
+      "rainfall_mm": 638.1
+    },
+    {
+      "district": "Latur",
+      "rainfall_mm": 932.0
+    },
+    {
+      "district": "Nanded",
+      "rainfall_mm": 1369.7
+    },
+    {
+      "district": "Parbhani",
+      "rainfall_mm": 1556.0
+    },
+    {
+      "district": "Akola",
+      "rainfall_mm": 904.0
+    },
+    {
+      "district": "Amraoti",
+      "rainfall_mm": 1800.1
+    },
+    {
+      "district": "Bhandara",
+      "rainfall_mm": 1448.8
+    },
+    {
+      "district": "Buldhana",
+      "rainfall_mm": 1592.1
+    },
+    {
+      "district": "Chandrapur",
+      "rainfall_mm": 1158.5
+    },
+    {
+      "district": "Gadchiroli",
+      "rainfall_mm": 1293.3
+    },
+    {
+      "district": "Gondia",
+      "rainfall_mm": 1135.1
+    },
+    {
+      "district": "Nagpur",
+      "rainfall_mm": 1266.9
+    },
+    {
+      "district": "Wardha",
+      "rainfall_mm": 1103.1
+    },
+    {
+      "district": "Washim",
+      "rainfall_mm": 1348.4
+    },
+    {
+      "district": "Yeotmal",
+      "rainfall_mm": 1054.7
+    }
+  ],
+  "Chhatisgarh": [
+    {
+      "district": "Balod",
+      "rainfall_mm": 1844.1
+    },
+    {
+      "district": "Baloda Bazar",
+      "rainfall_mm": 1160.3
+    },
+    {
+      "district": "Balrampur",
+      "rainfall_mm": 1309.1
+    },
+    {
+      "district": "Bastar",
+      "rainfall_mm": 1454.6
+    },
+    {
+      "district": "Bemetara",
+      "rainfall_mm": 1321.6
+    },
+    {
+      "district": "Bijapur",
+      "rainfall_mm": 1670.0
+    },
+    {
+      "district": "Bilaspur",
+      "rainfall_mm": 1230.2
+    },
+    {
+      "district": "Dantewada",
+      "rainfall_mm": 1163.9
+    },
+    {
+      "district": "Dhamtari",
+      "rainfall_mm": 2220.6
+    },
+    {
+      "district": "Durg",
+      "rainfall_mm": 1257.1
+    },
+    {
+      "district": "Gariaband",
+      "rainfall_mm": 1037.0
+    },
+    {
+      "district": "Gaurela-Pendra-Marwahi",
+      "rainfall_mm": 1226.4
+    },
+    {
+      "district": "Janjgir-Champa",
+      "rainfall_mm": 2185.2
+    },
+    {
+      "district": "Jashpur",
+      "rainfall_mm": 1790.3
+    },
+    {
+      "district": "Kabirdham",
+      "rainfall_mm": 1810.4
+    },
+    {
+      "district": "Kanker",
+      "rainfall_mm": 2012.6
+    },
+    {
+      "district": "Khairagarh-Chhuikhadan-Gandai",
+      "rainfall_mm": 1942.8
+    },
+    {
+      "district": "Kondagaon",
+      "rainfall_mm": 878.9
+    },
+    {
+      "district": "Korba",
+      "rainfall_mm": 754.7
+    },
+    {
+      "district": "Korea",
+      "rainfall_mm": 972.9
+    },
+    {
+      "district": "Mahasamund",
+      "rainfall_mm": 1136.8
+    },
+    {
+      "district": "Manendragarh-Chirmiri-Bharatpur",
+      "rainfall_mm": 1495.4
+    },
+    {
+      "district": "Mohala-Manpur-Chowki",
+      "rainfall_mm": 1056.9
+    },
+    {
+      "district": "Mungeli",
+      "rainfall_mm": 1043.6
+    },
+    {
+      "district": "Narayanpur",
+      "rainfall_mm": 802.9
+    },
+    {
+      "district": "Raigarh",
+      "rainfall_mm": 1315.5
+    },
+    {
+      "district": "Raipur",
+      "rainfall_mm": 958.2
+    },
+    {
+      "district": "Rajnandgaon",
+      "rainfall_mm": 1317.9
+    },
+    {
+      "district": "Sakti",
+      "rainfall_mm": 867.7
+    },
+    {
+      "district": "Sarangarh-Bilaigarh",
+      "rainfall_mm": 802.0
+    },
+    {
+      "district": "Sukma",
+      "rainfall_mm": 1241.1
+    },
+    {
+      "district": "Surajpur",
+      "rainfall_mm": 1235.4
+    },
+    {
+      "district": "Surguja",
+      "rainfall_mm": 1329.9
+    }
+  ],
+  "Andhra Pradesh": [
+    {
+      "district": "Anakapalli",
+      "rainfall_mm": 1004.9
+    },
+    {
+      "district": "Dr Br Ambedkar Konaseema",
+      "rainfall_mm": 1001.1
+    },
+    {
+      "district": "Bapatla",
+      "rainfall_mm": 849.1
+    },
+    {
+      "district": "East Godavari",
+      "rainfall_mm": 1056.8
+    },
+    {
+      "district": "Eluru",
+      "rainfall_mm": 1000.9
+    },
+    {
+      "district": "Guntur",
+      "rainfall_mm": 874.4
+    },
+    {
+      "district": "Kakinada",
+      "rainfall_mm": 728.4
+    },
+    {
+      "district": "Krishna",
+      "rainfall_mm": 918.5
+    },
+    {
+      "district": "Ntr District",
+      "rainfall_mm": 917.0
+    },
+    {
+      "district": "Palnadu",
+      "rainfall_mm": 1293.8
+    },
+    {
+      "district": "Parvathipuram Manyam",
+      "rainfall_mm": 931.2
+    },
+    {
+      "district": "Prakasam",
+      "rainfall_mm": 634.9
+    },
+    {
+      "district": "Sri Alluri Sitharamaraju District",
+      "rainfall_mm": 620.9
+    },
+    {
+      "district": "Spsr Nellore",
+      "rainfall_mm": 773.8
+    },
+    {
+      "district": "Srikakulam",
+      "rainfall_mm": 947.9
+    },
+    {
+      "district": "Vishakhapatnam",
+      "rainfall_mm": 1294.3
+    },
+    {
+      "district": "Vizianagaram",
+      "rainfall_mm": 870.3
+    },
+    {
+      "district": "West Godavari",
+      "rainfall_mm": 930.1
+    },
+    {
+      "district": "Yanam",
+      "rainfall_mm": 986.1
+    },
+    {
+      "district": "Anantapuramu",
+      "rainfall_mm": 1282.8
+    },
+    {
+      "district": "Annamayya District",
+      "rainfall_mm": 762.5
+    },
+    {
+      "district": "Chittoor",
+      "rainfall_mm": 1429.9
+    },
+    {
+      "district": "Kurnool",
+      "rainfall_mm": 1181.3
+    },
+    {
+      "district": "Sri Sathyasai District",
+      "rainfall_mm": 1310.2
+    },
+    {
+      "district": "Nandyal",
+      "rainfall_mm": 784.6
+    },
+    {
+      "district": "Tirupati",
+      "rainfall_mm": 985.3
+    },
+    {
+      "district": "Ysr District",
+      "rainfall_mm": 821.0
+    }
+  ],
+  "Telangana": [
+    {
+      "district": "Adilabad",
+      "rainfall_mm": 623.1
+    },
+    {
+      "district": "B. Kothagudem",
+      "rainfall_mm": 756.0
+    },
+    {
+      "district": "Hanumakonda",
+      "rainfall_mm": 1071.5
+    },
+    {
+      "district": "Hyderabad",
+      "rainfall_mm": 1022.4
+    },
+    {
+      "district": "J. Bhupalpally",
+      "rainfall_mm": 1313.1
+    },
+    {
+      "district": "Jagtial",
+      "rainfall_mm": 1101.8
+    },
+    {
+      "district": "Jangaon",
+      "rainfall_mm": 966.1
+    },
+    {
+      "district": "Jogulamba Gadwal",
+      "rainfall_mm": 946.3
+    },
+    {
+      "district": "Kamareddy",
+      "rainfall_mm": 772.8
+    },
+    {
+      "district": "Karimnagar",
+      "rainfall_mm": 1278.9
+    },
+    {
+      "district": "Khammam",
+      "rainfall_mm": 1147.0
+    },
+    {
+      "district": "Kumaram Bheem",
+      "rainfall_mm": 1578.4
+    },
+    {
+      "district": "M. Malkajgiri",
+      "rainfall_mm": 767.9
+    },
+    {
+      "district": "Mahabubabad",
+      "rainfall_mm": 978.7
+    },
+    {
+      "district": "Mahabubnagar",
+      "rainfall_mm": 719.6
+    },
+    {
+      "district": "Mancherial",
+      "rainfall_mm": 999.6
+    },
+    {
+      "district": "Medak",
+      "rainfall_mm": 918.6
+    },
+    {
+      "district": "Mulugu",
+      "rainfall_mm": 1196.6
+    },
+    {
+      "district": "Nagarkurnool",
+      "rainfall_mm": 1267.6
+    },
+    {
+      "district": "Nalgonda",
+      "rainfall_mm": 860.9
+    },
+    {
+      "district": "Narayanpet",
+      "rainfall_mm": 1351.0
+    },
+    {
+      "district": "Nirmal",
+      "rainfall_mm": 994.4
+    },
+    {
+      "district": "Nizamabad",
+      "rainfall_mm": 766.2
+    },
+    {
+      "district": "Peddapalle",
+      "rainfall_mm": 870.2
+    },
+    {
+      "district": "Rajanna Sircilla",
+      "rainfall_mm": 1164.4
+    },
+    {
+      "district": "Rangareddy",
+      "rainfall_mm": 1425.0
+    },
+    {
+      "district": "Sangareddy",
+      "rainfall_mm": 971.9
+    },
+    {
+      "district": "Sidoipet",
+      "rainfall_mm": 1414.6
+    },
+    {
+      "district": "Suryapet",
+      "rainfall_mm": 1200.2
+    },
+    {
+      "district": "Vikarabad",
+      "rainfall_mm": 1209.6
+    },
+    {
+      "district": "Wanaparthy",
+      "rainfall_mm": 622.6
+    },
+    {
+      "district": "Warangal",
+      "rainfall_mm": 752.2
+    },
+    {
+      "district": "Y. Bhuvanagiri",
+      "rainfall_mm": 486.0
+    }
+  ],
+  "Tamil Nadu": [
+    {
+      "district": "Ariyalur",
+      "rainfall_mm": 783.6
+    },
+    {
+      "district": "Chengalpattu",
+      "rainfall_mm": 715.3
+    },
+    {
+      "district": "Chennai",
+      "rainfall_mm": 733.3
+    },
+    {
+      "district": "Coimbatore",
+      "rainfall_mm": 579.0
+    },
+    {
+      "district": "Cuddalore",
+      "rainfall_mm": 560.9
+    },
+    {
+      "district": "Dharmapuri",
+      "rainfall_mm": 503.8
+    },
+    {
+      "district": "Dindigul",
+      "rainfall_mm": 559.5
+    },
+    {
+      "district": "Erode",
+      "rainfall_mm": 554.3
+    },
+    {
+      "district": "Kallakurichi",
+      "rainfall_mm": 431.6
+    },
+    {
+      "district": "Kancheepuram",
+      "rainfall_mm": 505.9
+    },
+    {
+      "district": "Kanyakumari",
+      "rainfall_mm": 745.8
+    },
+    {
+      "district": "Karur",
+      "rainfall_mm": 604.0
+    },
+    {
+      "district": "Krishnagiri",
+      "rainfall_mm": 777.6
+    },
+    {
+      "district": "Madurai",
+      "rainfall_mm": 1073.2
+    },
+    {
+      "district": "Mayiladuthurai",
+      "rainfall_mm": 684.8
+    },
+    {
+      "district": "Inagapattinam",
+      "rainfall_mm": 440.0
+    },
+    {
+      "district": "Namakkal",
+      "rainfall_mm": 484.0
+    },
+    {
+      "district": "Nilgiris",
+      "rainfall_mm": 612.6
+    },
+    {
+      "district": "Perambalur",
+      "rainfall_mm": 409.3
+    },
+    {
+      "district": "Pudukkottai",
+      "rainfall_mm": 733.6
+    },
+    {
+      "district": "Ramanathapuram",
+      "rainfall_mm": 752.7
+    },
+    {
+      "district": "Ranipet",
+      "rainfall_mm": 790.4
+    },
+    {
+      "district": "Salem",
+      "rainfall_mm": 604.9
+    },
+    {
+      "district": "Sivaganga",
+      "rainfall_mm": 646.2
+    },
+    {
+      "district": "Tenkasi",
+      "rainfall_mm": 432.4
+    },
+    {
+      "district": "Thanjavur",
+      "rainfall_mm": 584.0
+    },
+    {
+      "district": "Theni",
+      "rainfall_mm": 444.6
+    },
+    {
+      "district": "Tirunelveli",
+      "rainfall_mm": 762.5
+    },
+    {
+      "district": "Tirupattur",
+      "rainfall_mm": 559.4
+    },
+    {
+      "district": "Tiruppur",
+      "rainfall_mm": 393.7
+    },
+    {
+      "district": "Tiruvallur",
+      "rainfall_mm": 602.5
+    },
+    {
+      "district": "Tiruvannamalai",
+      "rainfall_mm": 474.9
+    },
+    {
+      "district": "Tiruvarur",
+      "rainfall_mm": 796.3
+    },
+    {
+      "district": "Toothukudi",
+      "rainfall_mm": 608.3
+    },
+    {
+      "district": "Trichy",
+      "rainfall_mm": 658.4
+    },
+    {
+      "district": "Vellore",
+      "rainfall_mm": 610.9
+    },
+    {
+      "district": "Villupuram",
+      "rainfall_mm": 430.7
+    },
+    {
+      "district": "Virudhunagar",
+      "rainfall_mm": 468.1
+    }
+  ],
+  "Puducherry": [
+    {
+      "district": "Karaikal",
+      "rainfall_mm": 753.9
+    },
+    {
+      "district": "Mahe",
+      "rainfall_mm": 431.0
+    },
+    {
+      "district": "Puducherry",
+      "rainfall_mm": 678.3
+    },
+    {
+      "district": "Yanam",
+      "rainfall_mm": 472.6
+    }
+  ],
+  "Karnataka": [
+    {
+      "district": "Dakshina Kannada",
+      "rainfall_mm": 709.5
+    },
+    {
+      "district": "Udupi",
+      "rainfall_mm": 1027.8
+    },
+    {
+      "district": "Uttara Kannada",
+      "rainfall_mm": 869.8
+    },
+    {
+      "district": "Bagalkote",
+      "rainfall_mm": 579.0
+    },
+    {
+      "district": "Belagavi",
+      "rainfall_mm": 528.6
+    },
+    {
+      "district": "Bidar",
+      "rainfall_mm": 356.5
+    },
+    {
+      "district": "Dharwad",
+      "rainfall_mm": 1012.7
+    },
+    {
+      "district": "Gadag",
+      "rainfall_mm": 77.7
+    },
+    {
+      "district": "Haveri",
+      "rainfall_mm": 536.5
+    },
+    {
+      "district": "Kalaburgi",
+      "rainfall_mm": 481.0
+    },
+    {
+      "district": "Koppal",
+      "rainfall_mm": 549.8
+    },
+    {
+      "district": "Raichur",
+      "rainfall_mm": 661.0
+    },
+    {
+      "district": "Vijayapura",
+      "rainfall_mm": 620.6
+    },
+    {
+      "district": "Yadgir",
+      "rainfall_mm": 516.9
+    },
+    {
+      "district": "Ballari",
+      "rainfall_mm": 372.3
+    },
+    {
+      "district": "Bengaluru Rural",
+      "rainfall_mm": 759.2
+    },
+    {
+      "district": "Bengaluru Urban",
+      "rainfall_mm": 693.2
+    },
+    {
+      "district": "Chamarajanagar",
+      "rainfall_mm": 337.4
+    },
+    {
+      "district": "Chikaballapura",
+      "rainfall_mm": 377.6
+    },
+    {
+      "district": "Chikkamagaluru",
+      "rainfall_mm": 920.2
+    },
+    {
+      "district": "Chitradurga",
+      "rainfall_mm": 239.5
+    },
+    {
+      "district": "Davangere",
+      "rainfall_mm": 601.9
+    },
+    {
+      "district": "Hassan",
+      "rainfall_mm": 622.9
+    },
+    {
+      "district": "Kodagu",
+      "rainfall_mm": 328.7
+    },
+    {
+      "district": "Kolar",
+      "rainfall_mm": 674.3
+    },
+    {
+      "district": "Mandya",
+      "rainfall_mm": 782.8
+    },
+    {
+      "district": "Mysuru",
+      "rainfall_mm": 693.5
+    },
+    {
+      "district": "Ramanagara",
+      "rainfall_mm": 323.0
+    },
+    {
+      "district": "Shivamogga",
+      "rainfall_mm": 418.1
+    },
+    {
+      "district": "Tumakuru",
+      "rainfall_mm": 704.0
+    },
+    {
+      "district": "Vijayanagara",
+      "rainfall_mm": 608.7
+    }
+  ],
+  "Kerala": [
+    {
+      "district": "Alapuzha",
+      "rainfall_mm": 524.6
+    },
+    {
+      "district": "Cannur",
+      "rainfall_mm": 903.4
+    },
+    {
+      "district": "Ernakulam",
+      "rainfall_mm": 619.3
+    },
+    {
+      "district": "Idukki",
+      "rainfall_mm": 445.6
+    },
+    {
+      "district": "Kasargod",
+      "rainfall_mm": 893.9
+    },
+    {
+      "district": "Kollam",
+      "rainfall_mm": 657.4
+    },
+    {
+      "district": "Kottayam",
+      "rainfall_mm": 652.8
+    },
+    {
+      "district": "Kozhikode",
+      "rainfall_mm": 590.0
+    },
+    {
+      "district": "Malappuram",
+      "rainfall_mm": 623.8
+    },
+    {
+      "district": "Palakkad",
+      "rainfall_mm": 692.3
+    },
+    {
+      "district": "Pathanamthitta",
+      "rainfall_mm": 838.6
+    },
+    {
+      "district": "Thiruvananthapuram",
+      "rainfall_mm": 1219.0
+    },
+    {
+      "district": "Thrissur",
+      "rainfall_mm": 520.6
+    },
+    {
+      "district": "Wynad",
+      "rainfall_mm": 870.5
+    }
+  ]
+}

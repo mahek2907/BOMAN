@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Household Water-Saving — AquaDash Research</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Montserrat:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+      body {
+        background: linear-gradient(
+          to bottom right,
+          #e6f7ff,
+          #f8fcff
+        ); /* soft gradient */
+        font-family: 'Merriweather', serif;
+        color: #1b2a41;
+        margin: 0;
+      }
+      .container {
+        max-width: 950px;
+        margin: 32px auto;
+        padding: 32px;
+        background: linear-gradient(
+          to bottom right,
+          #e6f7ff,
+          #f8fcff
+        ); /* matching container gradient */
+        border-radius: 16px;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+      }
+      header h1 {
+        font-family: 'Montserrat', sans-serif;
+        color: #08304b;
+        margin: 0;
+        font-size: 2rem;
+      }
+      header p {
+        color: #0f4c75;
+        margin-top: 8px;
+        line-height: 1.5;
+      }
+      .section {
+        margin-top: 24px;
+        line-height: 1.7;
+        color: #1b2a41;
+      }
+      ul {
+        margin-left: 22px;
+      }
+      .back {
+        display: inline-block;
+        margin-top: 8px;
+        color: #08304b;
+        text-decoration: underline;
+        font-weight: 600;
+      }
+      .chart-container {
+        width: 280px;
+        float: right;
+        margin-left: 24px;
+        margin-bottom: 24px;
+        background: #f0f8ff;
+        padding: 16px;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+      }
+      h2 {
+        font-family: 'Montserrat', sans-serif;
+        color: #0b3d91;
+        font-weight: 700;
+        margin-top: 32px;
+        margin-bottom: 12px;
+      }
+      h3 {
+        font-weight: 700;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        color: #2563eb;
+      }
+      p,
+      li {
+        font-size: 1rem;
+        margin-top: 6px;
+      }
+      li strong {
+        color: #000000;
+        font-weight: 700;
+      }
+      .clearfix::after {
+        content: '';
+        display: block;
+        clear: both;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container clearfix">
+      <a class="back" href="awareness.html">← Back</a>
+      <header>
+        <h1>Household Water-Saving Practices — Evidence & Guidance</h1>
+        <p>
+          A structured guide for households: practical retrofits, behavioural
+          nudges, and insights into water usage patterns.
+        </p>
+      </header>
+
+      <article class="section">
+        <h2>Abstract</h2>
+        <p>
+          Domestic water consumption can be significantly reduced through a
+          combination of physical retrofits, monitoring, and informed
+          behavioural changes. Key practices are summarized below with expected
+          savings and simple ROI considerations.
+        </p>
+
+        <div class="chart-container">
+          <canvas id="waterUsageChart"></canvas>
+          <p
+            style="
+              text-align: center;
+              font-size: 0.9rem;
+              color: #1b2a41;
+              font-weight: 600;
+            "
+          >
+            Average Daily Water Usage (Litres)
+          </p>
+        </div>
+
+        <h2>Household Water Usage Breakdown</h2>
+        <ul>
+          <li>
+            <strong>Toilet:</strong> ~150 L/day — Modern dual-flush systems save
+            20–40%.
+          </li>
+          <li>
+            <strong>Shower:</strong> ~200 L/day — Low-flow showerheads can
+            reduce usage by 30–50%.
+          </li>
+          <li>
+            <strong>Laundry:</strong> ~100 L/day — Efficient washing machines
+            save significant water.
+          </li>
+          <li>
+            <strong>Kitchen:</strong> ~80 L/day — Mindful dishwashing and
+            faucets with aerators help conserve water.
+          </li>
+          <li>
+            <strong>Outdoor Use:</strong> ~70 L/day — Garden irrigation, vehicle
+            washing — rainwater harvesting recommended.
+          </li>
+          <li>
+            <strong>Other:</strong> ~50 L/day — Miscellaneous usage, leaks, and
+            small appliances.
+          </li>
+        </ul>
+
+        <h2>High-Impact Practical Measures</h2>
+        <ul>
+          <li>
+            <strong>Fix leaks immediately:</strong> Even a small drip can waste
+            3,000–5,000 litres/year.
+          </li>
+          <li>
+            <strong>Dual-flush toilets:</strong> Save 20–40% of water compared
+            to older flushes.
+          </li>
+          <li>
+            <strong>Low-flow showerheads & faucet aerators:</strong> Reduce flow
+            by 30–50% without sacrificing comfort.
+          </li>
+          <li>
+            <strong>Efficient washing machines:</strong> Modern front-loaders
+            use 40–50% less water.
+          </li>
+        </ul>
+
+        <h2>Reuse & Recycling</h2>
+        <ul>
+          <li>
+            <strong>Greywater reuse:</strong> Showers/laundry water can irrigate
+            gardens (with proper filtering).
+          </li>
+          <li>
+            <strong>Rainwater harvesting:</strong> Use collected rainwater for
+            toilets and outdoor cleaning.
+          </li>
+          <li>
+            <strong>Bucket washing:</strong> Washing vehicles or floors with
+            buckets reduces wastage.
+          </li>
+        </ul>
+
+        <h2>Monitoring & Behavioural Interventions</h2>
+        <ul>
+          <li>
+            <strong>Smart meters:</strong> Track consumption and detect sudden
+            increases (leaks or faulty appliances).
+          </li>
+          <li>
+            <strong>Monthly manual checks:</strong> Simple readings help
+            households stay aware of usage.
+          </li>
+          <li>
+            <strong>Educate family members:</strong> Awareness of
+            high-consumption activities promotes better habits.
+          </li>
+        </ul>
+
+        <h2>References & Further Reading</h2>
+        <p style="font-size: 0.95rem; color: #0f4c75">
+          — Local municipal water conservation guides.<br />
+          — Technology brief: smart meters & IoT for water management.<br />
+          — Case studies on household water retrofits and ROI analysis.
+        </p>
+      </article>
+    </div>
+
+    <script>
+      const ctx = document.getElementById('waterUsageChart').getContext('2d');
+      new Chart(ctx, {
+        type: 'pie',
+        data: {
+          labels: [
+            'Toilet',
+            'Shower',
+            'Laundry',
+            'Kitchen',
+            'Outdoor',
+            'Other',
+          ],
+          datasets: [
+            {
+              data: [150, 200, 100, 80, 70, 50],
+              backgroundColor: [
+                '#1e3a8a',
+                '#3b82f6',
+                '#1f7a3e',
+                '#22c55e',
+                '#60a5fa',
+                '#4ade80',
+              ],
+              hoverOffset: 10,
+              borderColor: '#fff',
+              borderWidth: 2,
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { color: '#1b2a41', font: { size: 12 } },
+            },
+            tooltip: {
+              callbacks: {
+                label: function (context) {
+                  return context.label + ': ' + context.raw + ' L';
+                },
+              },
+            },
+          },
+        },
+      });
+    </script>
+  </body>
+</html>

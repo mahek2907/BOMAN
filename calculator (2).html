@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Runoff Estimator & Aquifer Guide</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+<style>
+  body { font-family: 'Poppins', sans-serif; }
+  h1,h2 { font-family: 'Montserrat', sans-serif; }
+  .result-box {
+    background: linear-gradient(to right, #e0f2fe, #f0f9ff);
+    padding: 1.5rem 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+</style>
+</head>
+<body class="min-h-screen bg-gradient-to-br from-blue-50 via-sky-50 to-blue-100 text-gray-900">
+
+<!-- PAGE 1: Runoff Estimator -->
+<section id="estimator">
+  <main class="max-w-5xl mx-auto px-6 py-10">
+    <header class="text-center mb-12">
+      <h1 class="text-4xl font-extrabold text-sky-700 drop-shadow-sm">Runoff Estimator</h1>
+      <p class="mt-3 text-gray-600 text-lg">Estimate rooftop water collection and recharge potential based on rainfall and property details.</p>
+    </header>
+
+    <div class="grid lg:grid-cols-2 gap-10">
+      <!-- Input Form -->
+      <section class="bg-white shadow-xl rounded-2xl p-8 border border-gray-200">
+        <h2 class="text-2xl font-semibold text-sky-700 mb-6">Input Details</h2>
+        <form id="calc-form" class="space-y-6">
+          <div>
+            <label for="area" class="block text-sm font-semibold text-gray-700">Rooftop Area (m²)</label>
+            <input id="area" type="number" min="0" class="w-full mt-2 rounded-xl border-gray-300 p-3 focus:ring-2 focus:ring-sky-400" placeholder="e.g., 120" required />
+          </div>
+          <div>
+            <label for="material" class="block text-sm font-semibold text-gray-700">Rooftop Material</label>
+            <select id="material" class="w-full mt-2 rounded-xl border-gray-300 p-3 focus:ring-2 focus:ring-sky-400" required>
+              <option value="" disabled selected>Select material</option>
+              <option value="0.9">Concrete roof</option>
+              <option value="0.85">Tiles / Metal sheets</option>
+              <option value="0.8">Asbestos sheets</option>
+              <option value="0.75">Pitched roof tiles</option>
+              <option value="0.6">Compacted earth</option>
+            </select>
+          </div>
+          <div>
+            <label for="state" class="block text-sm font-semibold text-gray-700">Select State / UT</label>
+            <select id="state" class="w-full mt-2 rounded-xl border-gray-300 p-3 focus:ring-2 focus:ring-sky-400" required>
+              <option value="" disabled selected>Select state</option>
+            </select>
+          </div>
+          <div>
+            <label for="district" class="block text-sm font-semibold text-gray-700">Select District</label>
+            <select id="district" class="w-full mt-2 rounded-xl border-gray-300 p-3 focus:ring-2 focus:ring-sky-400" required>
+              <option value="" disabled selected>Select district</option>
+            </select>
+          </div>
+          <div>
+            <label for="rainfall" class="block text-sm font-semibold text-gray-700">Yearly Rainfall (mm)</label>
+            <input id="rainfall" type="number" readonly class="w-full mt-2 rounded-xl border-gray-300 p-3 bg-gray-100 text-gray-600" />
+          </div>
+          <div>
+            <label for="residents" class="block text-sm font-semibold text-gray-700">Number of Residents</label>
+            <input id="residents" type="number" min="0" class="w-full mt-2 rounded-xl border-gray-300 p-3 focus:ring-2 focus:ring-sky-400" placeholder="e.g., 5" required />
+          </div>
+          <div class="flex gap-4 pt-4">
+            <button type="button" id="calcBtn" class="flex-1 bg-sky-600 text-white rounded-xl px-5 py-3 font-semibold hover:bg-sky-700">Calculate</button>
+            <button type="reset" id="resetBtn" class="flex-1 bg-gray-100 text-gray-700 rounded-xl px-5 py-3 font-semibold border hover:bg-gray-200">Reset</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Results & Graph -->
+      <section class="bg-white shadow-xl rounded-2xl p-8 border border-gray-200">
+        <h2 class="text-2xl font-semibold text-sky-700 mb-6">Results</h2>
+        <div id="results" class="flex flex-col gap-4 text-center text-gray-800">
+          <p class="text-gray-500">Enter details and click "Calculate"</p>
+        </div>
+
+        <div class="mt-6">
+          <canvas id="usageChart" class="hidden"></canvas>
+        </div>
+
+        <div id="scaleButtons" class="flex justify-center gap-2 mt-4 hidden">
+          <button id="btnYear" class="px-3 py-1 rounded-xl bg-sky-600 text-white">Year</button>
+          <button id="btnMonth" class="px-3 py-1 rounded-xl bg-gray-100 text-gray-700">Month</button>
+          <button id="btnDay" class="px-3 py-1 rounded-xl bg-gray-100 text-gray-700">Day</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="text-center mt-10">
+      <a href="aquifer.html" class="inline-block bg-sky-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-sky-700 transition">Next →</a>
+    </div>
+  </main>
+</section>
+
+<script>
+const fmt = n => new Intl.NumberFormat().format(n);
+let yearly = { discharge:0, recharge:0, demand:0 };
+let rainfallData = {};
+let usageChart = null;
+
+// Load rainfall dataset
+fetch('rainfall_dataset_complete.json')
+  .then(res => res.json())
+  .then(data => { rainfallData = data; populateStates(); });
+
+function populateStates() {
+  const stateSelect = document.getElementById('state');
+  stateSelect.innerHTML = '<option value="" disabled selected>Select state</option>';
+  Object.keys(rainfallData).sort().forEach(state => {
+    const opt = document.createElement('option'); 
+    opt.value=state;
+    opt.textContent=state;
+    stateSelect.appendChild(opt);
+  });
+}
+
+document.getElementById('state').addEventListener('change', ()=>{
+  const state = document.getElementById('state').value;
+  const districtSelect = document.getElementById('district');
+  districtSelect.innerHTML = '<option value="" disabled selected>Select district</option>';
+  if(state && rainfallData[state]){
+    rainfallData[state].sort((a,b)=>a.district.localeCompare(b.district)).forEach(d=>{
+      const opt=document.createElement('option');
+      opt.value=d.district; 
+      opt.textContent=d.district;
+      districtSelect.appendChild(opt);
+    });
+  }
+  document.getElementById('rainfall').value='';
+});
+
+document.getElementById('district').addEventListener('change', ()=>{
+  const state=document.getElementById('state').value;
+  const district=document.getElementById('district').value;
+  if(state && district && rainfallData[state]){
+    const match=rainfallData[state].find(d=>d.district===district);
+    if(match) document.getElementById('rainfall').value = match.rainfall_mm;
+  }
+});
+
+document.getElementById('calcBtn').addEventListener('click', calc);
+document.getElementById('resetBtn').addEventListener('click', ()=>{
+  document.getElementById('results').innerHTML='<p class="text-gray-500">Enter details and click "Calculate"</p>';
+  document.getElementById('usageChart').classList.add('hidden');
+  document.getElementById('scaleButtons').classList.add('hidden');
+  if(usageChart) usageChart.destroy();
+  localStorage.removeItem('yearlyData');
+});
+
+function calc(){
+  const area=parseFloat(document.getElementById('area').value);
+  const coeff=parseFloat(document.getElementById('material').value);
+  const rainfallMM=parseFloat(document.getElementById('rainfall').value);
+  const residents=parseInt(document.getElementById('residents').value);
+  if(!area||!coeff||!rainfallMM||!residents){ 
+    alert('⚠️ Fill all fields'); 
+    return; 
+  }
+  const rainfallM = rainfallMM/1000;
+  yearly.discharge = coeff*rainfallM*area*1000;
+  yearly.recharge = yearly.discharge*0.8;
+  yearly.demand = residents*135*365;
+  localStorage.setItem('yearlyData', JSON.stringify(yearly));
+  showResults('year');
+}
+
+function showResults(scale){
+  let discharge=yearly.discharge, recharge=yearly.recharge, demand=yearly.demand;
+  if(scale==='month'){ discharge/=12; recharge/=12; demand/=12; }
+  else if(scale==='day'){ discharge/=365; recharge/=365; demand/=365; }
+
+  document.getElementById('results').innerHTML=`
+    <div class="result-box"><div class="font-semibold">Runoff</div><div class="text-lg">${fmt(discharge)} L</div></div>
+    <div class="result-box"><div class="font-semibold">Recharge</div><div class="text-lg">${fmt(recharge)} L</div></div>
+    <div class="result-box"><div class="font-semibold">Demand</div><div class="text-lg">${fmt(demand)} L</div></div>
+  `;
+
+  const canvas = document.getElementById('usageChart');
+  canvas.classList.remove('hidden');
+  document.getElementById('scaleButtons').classList.remove('hidden');
+
+  if(usageChart) usageChart.destroy();
+  usageChart=new Chart(canvas.getContext('2d'),{
+    type:'bar',
+    data:{ 
+      labels:['Runoff','Recharge','Demand'], 
+      datasets:[{ label:'Liters', data:[discharge,recharge,demand], backgroundColor:['#38bdf8','#0ea5e9','#0369a1'] }] 
+    },
+    options:{ 
+      responsive:true, 
+      plugins:{ legend:{display:false}, title:{display:true, text:`Water Usage Overview (${scale})`} }, 
+      scales:{ y:{ beginAtZero:true } } 
+    }
+  });
+
+  ['Year','Month','Day'].forEach(s=>{
+    const btn=document.getElementById('btn'+s);
+    btn.className = s.toLowerCase()===scale
+      ? 'px-3 py-1 rounded-xl bg-sky-600 text-white'
+      : 'px-3 py-1 rounded-xl bg-gray-100 text-gray-700';
+    btn.onclick = ()=>showResults(s.toLowerCase());
+  });
+}
+</script>
+</body>
+</html>

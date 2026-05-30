@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Water Pollution & Treatment — AquaDash</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Montserrat:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+      body {
+        background: linear-gradient(to bottom right, #e6f7ff, #f8fcff);
+        font-family: 'Merriweather', serif;
+        color: #1b2a41;
+        margin: 0;
+      }
+      .container {
+        max-width: 950px;
+        margin: 32px auto;
+        padding: 32px;
+        background: #fff;
+        border-radius: 16px;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+        position: relative;
+      }
+      header h1 {
+        font-family: 'Montserrat', sans-serif;
+        color: #08304b;
+        margin: 0;
+        font-size: 2rem;
+      }
+      .section {
+        margin-top: 24px;
+        line-height: 1.7;
+        color: #1b2a41;
+      }
+      ul {
+        margin-left: 22px;
+      }
+      .back {
+        display: inline-block;
+        margin-top: 8px;
+        color: #08304b;
+        text-decoration: underline;
+        font-weight: 600;
+      }
+      .chart-container {
+        width: 300px;
+        float: right;
+        margin-left: 24px;
+        margin-bottom: 24px;
+        background: #f0f8ff;
+        padding: 16px;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(0, 0, 0, 0.05);
+      }
+      h2 {
+        font-family: 'Montserrat', sans-serif;
+        color: #0b3d91;
+        font-weight: 700;
+        margin-top: 32px;
+        margin-bottom: 12px;
+      }
+      h3 {
+        font-weight: 700;
+        margin-top: 20px;
+        margin-bottom: 10px;
+        color: #2563eb;
+      }
+      p,
+      li {
+        font-size: 1rem;
+        margin-top: 6px;
+      }
+      li strong {
+        color: #000000;
+        font-weight: 700;
+      }
+      .clearfix::after {
+        content: '';
+        display: block;
+        clear: both;
+      }
+      a:hover {
+        color: #1e40af;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container clearfix">
+      <a class="back" href="awareness.html">← Back</a>
+      <header>
+        <h1>Water Pollution & Treatment — Comprehensive Overview</h1>
+        <p>
+          Understanding sources, impacts, and treatment methods of water
+          pollution with data-driven insights for sustainable management.
+        </p>
+      </header>
+
+      <article class="section">
+        <div class="chart-container">
+          <canvas id="pollutionChart"></canvas>
+          <p
+            style="
+              text-align: center;
+              font-size: 0.9rem;
+              color: #1b2a41;
+              font-weight: 600;
+            "
+          >
+            Estimated Contribution of Pollution Sources (%)
+          </p>
+        </div>
+
+        <h2>Sources of Water Pollution</h2>
+        <ul>
+          <li>
+            <strong>Domestic sewage:</strong> Major contributor in urban areas;
+            includes untreated wastewater, detergents, and organic waste.
+          </li>
+          <li>
+            <strong>Industrial effluents:</strong> Chemical, textile, leather,
+            pharmaceutical, and metal industries discharge toxic compounds.
+          </li>
+          <li>
+            <strong>Agricultural runoff:</strong> Fertilizers, pesticides, and
+            animal waste leading to eutrophication.
+          </li>
+          <li>
+            <strong>Mining activities:</strong> Heavy metals and acidic
+            effluents affecting surface and groundwater.
+          </li>
+          <li>
+            <strong>Marine & oil spills:</strong> Localized but highly toxic and
+            persistent.
+          </li>
+          <li>
+            <strong>Plastic & microplastic waste:</strong> Non-biodegradable,
+            affecting aquatic life and ecosystems.
+          </li>
+        </ul>
+
+        <h2>Treatment Approaches</h2>
+        <ul>
+          <li>
+            <strong>STPs (Sewage Treatment Plants):</strong> Biological
+            treatment (activated sludge, MBBR), tertiary filtration,
+            disinfection, sludge management, reuse in irrigation or industry.
+          </li>
+          <li>
+            <strong>ETPs (Effluent Treatment Plants):</strong> Tailored to
+            industrial discharge: chemical coagulation, neutralization,
+            sedimentation, and biological treatments.
+          </li>
+          <li>
+            <strong>Nature-based solutions:</strong> Constructed wetlands, reed
+            beds, floating treatment wetlands — suitable for decentralized,
+            low-cost treatment and natural purification.
+          </li>
+          <li>
+            <strong>Advanced technologies:</strong> Membrane filtration (RO,
+            UF), UV disinfection, ozonation, and bio-electrochemical systems for
+            high-purity reuse.
+          </li>
+        </ul>
+
+        <h2>Policy, Monitoring & Awareness</h2>
+        <ul>
+          <li>
+            Regulatory monitoring: CPCB & State PCB standards for effluents.
+          </li>
+          <li>Incentives for wastewater reuse in agriculture and industry.</li>
+          <li>Public awareness campaigns to reduce pollution at source.</li>
+          <li>
+            Water quality reporting dashboards and community-led monitoring
+            programs.
+          </li>
+        </ul>
+
+        <h2>References & Further Reading</h2>
+        <p style="font-size: 0.95rem; color: #0f4c75">
+          — CPCB manuals on effluent standards.<br />
+          — CGWB technical notes on water quality.<br />
+          — Local municipal STP guidelines.<br />
+          — UN Water and WHO guidelines on wastewater reuse.<br />
+          — Case studies on constructed wetlands and decentralized treatment
+          solutions.
+        </p>
+      </article>
+    </div>
+
+    <script>
+      const ctx = document.getElementById('pollutionChart').getContext('2d');
+      new Chart(ctx, {
+        type: 'doughnut',
+        data: {
+          labels: [
+            'Domestic Sewage',
+            'Industrial Effluents',
+            'Agricultural Runoff',
+            'Mining',
+            'Oil Spills',
+            'Plastics',
+          ],
+          datasets: [
+            {
+              data: [35, 25, 20, 8, 7, 5],
+              backgroundColor: [
+                '#1e3a8a',
+                '#3b82f6',
+                '#1f7a3e',
+                '#22c55e',
+                '#60a5fa',
+                '#4ade80',
+              ],
+              borderColor: '#fff',
+              borderWidth: 2,
+            },
+          ],
+        },
+        options: {
+          responsive: true,
+          plugins: {
+            legend: {
+              position: 'bottom',
+              labels: { color: '#1b2a41', font: { size: 12 } },
+            },
+            tooltip: {
+              callbacks: {
+                label: function (context) {
+                  return context.label + ': ' + context.raw + '%';
+                },
+              },
+            },
+          },
+        },
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recommended Dimensions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body
+    class="min-h-screen bg-gradient-to-br from-green-100 via-white to-green-200 text-gray-900"
+  >
+    <main class="max-w-4xl mx-auto px-6 py-10">
+      <header class="text-center mb-12">
+        <h1 class="text-4xl font-extrabold text-green-700 drop-shadow-sm">
+          📐 Recommended Dimensions
+        </h1>
+        <p class="mt-3 text-gray-600 text-lg">
+          Based on your input, here are suggested tank & recharge pit sizes.
+        </p>
+        <a
+          href="calculator.html"
+          class="mt-5 inline-block text-green-700 font-medium hover:text-green-900"
+          >← Back</a
+        >
+      </header>
+
+      <section id="dimensions" class="grid gap-8 text-lg"></section>
+    </main>
+
+    <script>
+      const fmt = (n) => new Intl.NumberFormat().format(n);
+
+      function loadDimensions() {
+        const data = JSON.parse(localStorage.getItem('yearlyData'));
+        if (!data) {
+          document.getElementById('dimensions').innerHTML =
+            "<p class='text-red-600 text-center'>⚠️ No calculation data found. Please go back.</p>";
+          return;
+        }
+
+        // Tank recommendation: demand for 30 days
+        const dailyDemand = data.demand / 365;
+        const tankCapacity = dailyDemand * 30; // liters
+
+        // Assume practical tank depth 2m → area = volume / depth
+        const tankDepth = 2;
+        const tankArea = tankCapacity / (tankDepth * 1000); // m²
+        const tankSide = Math.sqrt(tankArea);
+
+        // Recharge pit recommendation: excess water / (depth * 1000)
+        const excess = data.discharge - tankCapacity;
+        const pitDepth = 2;
+        const pitArea = excess / (pitDepth * 1000);
+        const pitSide = Math.sqrt(Math.max(pitArea, 1));
+
+        document.getElementById('dimensions').innerHTML = `
+          <div class="p-6 rounded-xl border shadow bg-white">
+            <h2 class="text-2xl font-bold text-green-700 mb-4">💧 Storage Tank</h2>
+            <p>Recommended capacity: <b>${fmt(
+              Math.round(tankCapacity)
+            )} L</b> (≈ 30 days demand).</p>
+            <p>Suggested dimensions: ${tankSide.toFixed(
+              1
+            )} m × ${tankSide.toFixed(1)} m × ${tankDepth} m</p>
+          </div>
+          <div class="p-6 rounded-xl border shadow bg-white">
+            <h2 class="text-2xl font-bold text-blue-700 mb-4">🌍 Recharge Pit</h2>
+            <p>Excess water available for recharge: <b>${fmt(
+              Math.round(excess)
+            )} L/year</b></p>
+            <p>Suggested pit size: ${pitSide.toFixed(1)} m × ${pitSide.toFixed(
+          1
+        )} m × ${pitDepth} m</p>
+          </div>
+        `;
+      }
+
+      loadDimensions();
+    </script>
+  </body>
+</html>

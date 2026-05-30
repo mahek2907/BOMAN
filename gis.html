@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GIS Tool - Rain & Recharge Hub</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.css"
+    />
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.draw/1.0.4/leaflet.draw.js"></script>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background: #e0f7fa;
+      }
+      h1 {
+        text-align: center;
+        padding: 1rem;
+        color: #0f4c75;
+      }
+      #map {
+        height: 70vh;
+        width: 90%;
+        max-width: 1200px;
+        margin: 0 auto;
+        border-radius: 1rem;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+      }
+      .inputs-container {
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+        margin: 1rem auto;
+        flex-wrap: wrap;
+        max-width: 1200px;
+      }
+      .inputs-container input {
+        padding: 0.5rem 1rem;
+        border-radius: 0.5rem;
+        border: 1px solid #0f4c75;
+        width: 150px;
+        text-align: center;
+        font-family: 'Poppins', sans-serif;
+      }
+      .inputs-container button {
+        background: #0f4c75;
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 0.5rem;
+        font-weight: bold;
+        cursor: pointer;
+        font-family: 'Poppins', sans-serif;
+        transition: all 0.3s ease;
+      }
+      .inputs-container button:hover {
+        background: #1976a5;
+      }
+      .info-box {
+        max-width: 1200px;
+        margin: 1rem auto;
+        padding: 1rem 2rem;
+        background: #f0f8ff;
+        border-radius: 1rem;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        font-size: 1rem;
+        color: #0f4c75;
+        font-weight: 600;
+      }
+      .info-box div {
+        margin: 0.5rem 1rem;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>GIS Tool - Measure Rooftop Area</h1>
+
+    <div class="inputs-container">
+      <input type="text" id="lat" placeholder="Latitude" />
+      <input type="text" id="lng" placeholder="Longitude" />
+      <button id="gotoBtn">Go to Lat/Lng</button>
+    </div>
+
+    <div id="map"></div>
+
+    <div class="info-box">
+      <div>Area: <span id="area">0</span> m²</div>
+      <div>Perimeter: <span id="perimeter">0</span> m</div>
+    </div>
+
+    <script>
+      // Initialize map
+      const map = L.map('map').setView([22.5, 80], 5);
+
+      // Add OpenStreetMap tiles
+      L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        attribution: '© OpenStreetMap contributors',
+      }).addTo(map);
+
+      // Feature Group for drawn items
+      const drawnItems = new L.FeatureGroup();
+      map.addLayer(drawnItems);
+
+      // Draw control
+      const drawControl = new L.Control.Draw({
+        edit: { featureGroup: drawnItems },
+        draw: {
+          polygon: true,
+          polyline: false,
+          circle: false,
+          rectangle: false,
+          marker: false,
+          circlemarker: false,
+        },
+      });
+      map.addControl(drawControl);
+
+      // Area & perimeter update function
+      function updateMeasurements(layer) {
+        const latlngs = layer.getLatLngs()[0];
+        let area = L.GeometryUtil.geodesicArea(latlngs);
+        let perimeter = 0;
+        for (let i = 0; i < latlngs.length; i++) {
+          let next = latlngs[(i + 1) % latlngs.length];
+          perimeter += latlngs[i].distanceTo(next);
+        }
+        document.getElementById('area').innerText = area.toFixed(2);
+        document.getElementById('perimeter').innerText = perimeter.toFixed(2);
+      }
+
+      // Handle polygon creation
+      map.on(L.Draw.Event.CREATED, function (event) {
+        const layer = event.layer;
+        drawnItems.addLayer(layer);
+        updateMeasurements(layer);
+        layer.on('edit', () => updateMeasurements(layer));
+      });
+
+      // Go to Lat/Lng logic
+      document.getElementById('gotoBtn').addEventListener('click', () => {
+        const lat = parseFloat(document.getElementById('lat').value);
+        const lng = parseFloat(document.getElementById('lng').value);
+        if (!isNaN(lat) && !isNaN(lng)) {
+          map.setView([lat, lng], 20);
+          if (window.tempMarker) {
+            map.removeLayer(window.tempMarker);
+          }
+          window.tempMarker = L.marker([lat, lng]).addTo(map);
+        } else {
+          alert('Please enter valid latitude and longitude.');
+        }
+      });
+    </script>
+
+    <!-- Geometry util for area calculation -->
+    <script src="https://cdn.jsdelivr.net/npm/leaflet-geometryutil@0.9.3/src/leaflet.geometryutil.js"></script>
+  </body>
+</html>

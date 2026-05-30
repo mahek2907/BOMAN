@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Rain & Recharge Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Poppins:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      /* ================= Splash Screen ================= */
+      #splash {
+        position: fixed;
+        inset: 0;
+        background: linear-gradient(to bottom right, #0a192f, #112d4e);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        z-index: 9999;
+        overflow: hidden;
+      }
+
+      #splash::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at center,
+          rgba(0, 188, 212, 0.15),
+          transparent 70%
+        );
+      }
+
+      /* Ripple animation circles */
+      .ripple {
+        position: absolute;
+        border: 2px solid rgba(0, 188, 212, 0.6);
+        border-radius: 50%;
+        animation: ripple 6s infinite;
+        opacity: 0;
+      }
+      .r1 {
+        width: 200px;
+        height: 200px;
+        animation-delay: 0s;
+      }
+      .r2 {
+        width: 300px;
+        height: 300px;
+        animation-delay: 2s;
+      }
+      .r3 {
+        width: 400px;
+        height: 400px;
+        animation-delay: 4s;
+      }
+
+      @keyframes ripple {
+        0% {
+          transform: scale(0.8);
+          opacity: 0.6;
+        }
+        70% {
+          transform: scale(1.5);
+          opacity: 0;
+        }
+        100% {
+          opacity: 0;
+        }
+      }
+
+      .ripple-text {
+        color: #e0f7fa;
+        font-size: 3rem;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        text-shadow: 0 0 15px rgba(0, 188, 212, 0.6),
+          0 0 30px rgba(0, 188, 212, 0.3);
+        animation: fadePulse 3s infinite ease-in-out;
+        z-index: 10;
+        font-family: 'Poppins', sans-serif;
+      }
+
+      .tagline {
+        color: #b3e5fc;
+        font-size: 1rem;
+        margin-top: 0.5rem;
+        font-weight: 400;
+        font-family: 'Poppins', sans-serif;
+        letter-spacing: 1px;
+        z-index: 10;
+      }
+
+      @keyframes fadePulse {
+        0% {
+          opacity: 0.9;
+          transform: scale(1);
+        }
+        50% {
+          opacity: 1;
+          transform: scale(1.05);
+        }
+        100% {
+          opacity: 0.9;
+          transform: scale(1);
+        }
+      }
+
+      .splash-hide {
+        animation: splashFade 0.8s forwards;
+      }
+
+      @keyframes splashFade {
+        0% {
+          opacity: 1;
+          transform: scale(1);
+          filter: blur(0);
+        }
+        100% {
+          opacity: 0;
+          transform: scale(0.95);
+          filter: blur(6px);
+        }
+      }
+
+      /* ================= Hero Section ================= */
+      #hero {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background: linear-gradient(90deg, #0f4c75, #1976a5);
+        padding: 4rem 2rem;
+        border-radius: 1rem;
+        margin: 2rem;
+        position: relative;
+        overflow: hidden;
+        flex-wrap: wrap;
+      }
+
+      #hero-text {
+        flex: 1;
+        color: white;
+        z-index: 10;
+        min-width: 280px;
+      }
+
+      #hero-text h1 {
+        font-size: 4rem;
+        font-weight: 800;
+        font-family: 'Montserrat', sans-serif;
+      }
+
+      #hero-text p {
+        margin-top: 1rem;
+        font-size: 1.2rem;
+        line-height: 1.7;
+        max-width: 600px;
+      }
+
+      #hero-globe {
+        flex: 1;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-width: 250px;
+        margin-top: 2rem;
+      }
+
+      .globe-wrapper {
+        width: 250px;
+        height: 250px;
+        border-radius: 50%;
+        overflow: hidden;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+      }
+
+      .globe-wrapper img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      /* ================= CTA Cards ================= */
+      #features {
+        max-width: 1200px;
+        margin: 2rem auto;
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+        padding: 0 1rem;
+      }
+
+      .feature-card {
+        background: #f0f8ff;
+        border-radius: 1rem;
+        padding: 2rem;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        transition: all 0.3s ease;
+      }
+
+      .feature-card:hover {
+        transform: translateY(-5px) scale(1.02);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+      }
+
+      .feature-card h2 {
+        font-size: 1.75rem;
+        font-weight: 700;
+        color: #0f4c75;
+        margin-bottom: 1rem;
+        font-family: 'Montserrat', sans-serif;
+        text-align: center;
+      }
+
+      .feature-card p {
+        color: #555;
+        margin-bottom: 1.5rem;
+        text-align: center;
+        font-family: 'Poppins', sans-serif;
+        font-size: 0.95rem;
+      }
+
+      .feature-card a {
+        background: #0f4c75;
+        color: white;
+        padding: 0.75rem 1.5rem;
+        border-radius: 0.75rem;
+        font-weight: bold;
+        display: block;
+        width: fit-content;
+        margin: 0 auto;
+        text-align: center;
+        transition: all 0.3s ease;
+        font-family: 'Poppins', sans-serif;
+      }
+
+      .feature-card a:hover {
+        background: #1976a5;
+      }
+
+      .feature-card svg {
+        display: block;
+        margin: 0 auto 1rem auto;
+        width: 48px;
+        height: 48px;
+        color: #0f4c75;
+      }
+
+      /* ================= GIS Button ================= */
+      #gisBtnContainer {
+        text-align: center;
+        margin: 2rem 0;
+        display: none;
+      }
+
+      #gisBtn {
+        background: #0f4c75;
+        color: white;
+        padding: 1rem 2rem;
+        border-radius: 1rem;
+        font-weight: bold;
+        cursor: pointer;
+        font-family: 'Poppins', sans-serif;
+        transition: all 0.3s ease;
+        text-align: center;
+        line-height: 1.2;
+        display: inline-block;
+      }
+
+      #gisBtn:hover {
+        background: #1976a5;
+      }
+
+      #gisBtn span {
+        display: block;
+        font-size: 0.8rem;
+        color: #cce6ff;
+        margin-top: 3px;
+      }
+    </style>
+  </head>
+
+  <body class="bg-gray-50">
+    <!-- Splash Screen -->
+    <div id="splash">
+      <div class="ripple r1"></div>
+      <div class="ripple r2"></div>
+      <div class="ripple r3"></div>
+      <h1 class="ripple-text">AquaDash</h1>
+      <p class="tagline">Smart Water Management</p>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero">
+      <div id="hero-text">
+        <h1>Rain & Recharge Hub</h1>
+        <p>
+          Leverage interactive maps and dynamic pie charts to estimate runoff
+          and recharge potential, analyze water demand, and support informed
+          decisions for sustainable water management in communities.
+        </p>
+      </div>
+      <div id="hero-globe">
+        <div class="globe-wrapper">
+          <img
+            src="https://i.pinimg.com/originals/2b/07/f6/2b07f62987e987d4e53e84aa8b963b83.gif"
+            alt="Earth Globe"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- GIS Button -->
+    <div id="gisBtnContainer">
+      <div id="gisBtn">
+        Use GIS
+        <span>Know your latitude and longitude</span>
+      </div>
+    </div>
+
+    <!-- Features / CTA Cards -->
+    <section id="features">
+      <!-- Recharge Estimator -->
+      <div class="feature-card">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M12 8v4l3 3m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+          />
+        </svg>
+        <h2>Recharge Estimator</h2>
+        <p>
+          Calculate potential runoff and recharge based on rooftop area,
+          material, and rainfall to optimize water conservation strategies.
+        </p>
+        <a href="calculator.html">Start</a>
+      </div>
+
+      <!-- Rainfall Map -->
+      <div class="feature-card">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M8 17l4 4 4-4m0-10l-4-4-4 4M12 3v18"
+          />
+        </svg>
+        <h2>Rainfall Map</h2>
+        <p>
+          View an interactive political map of India where hovering over each
+          state displays rainfall data and trends for precise water management
+          analysis.
+        </p>
+        <a href="rainfall.html">Open</a>
+      </div>
+
+      <!-- Public Awareness -->
+      <div class="feature-card">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6 6
+0 10-12 0v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6
+0v-1m6 0H9"
+          />
+        </svg>
+        <h2>Public Awareness</h2>
+        <p>
+          Access water conservation tips, learn about campaigns, and engage
+          communities to promote sustainable water practices.
+        </p>
+        <a href="awareness.html">Explore</a>
+      </div>
+    </section>
+
+    <script>
+      // Splash Screen + GIS Button Logic
+      window.addEventListener('DOMContentLoaded', () => {
+        const splash = document.getElementById('splash');
+        const gisContainer = document.getElementById('gisBtnContainer');
+
+        splash.style.display = 'flex';
+        setTimeout(() => {
+          splash.classList.add('splash-hide');
+          setTimeout(() => {
+            splash.style.display = 'none';
+            gisContainer.style.display = 'block'; // Show GIS button after splash
+          }, 800);
+        }, 3000);
+
+        // Add GIS click event
+        document.getElementById('gisBtn').addEventListener('click', () => {
+          window.open('gis.html', '_blank'); // Open GIS page
+        });
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Principal Aquifers — AquaDash Reference</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Montserrat:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        background: linear-gradient(
+          to bottom right,
+          #e6f7ff,
+          #f8fcff
+        ); /* page background */
+        font-family: 'Merriweather', serif;
+        color: #08304b;
+        margin: 0;
+      }
+      .container {
+        max-width: 980px;
+        margin: 28px auto;
+        padding: 28px;
+        background: linear-gradient(
+          to bottom right,
+          #e6f7ff,
+          #f8fcff
+        ); /* container soft gradient */
+        border-radius: 12px;
+        box-shadow: 0 10px 35px rgba(7, 20, 40, 0.06);
+      }
+      header h1 {
+        font-family: 'Montserrat', sans-serif;
+        color: #0f4c75;
+        margin: 0;
+        font-size: 1.8rem;
+      }
+      p.lead {
+        color: #154b58;
+        margin-top: 8px;
+      }
+      .table-wrap {
+        margin-top: 18px;
+        overflow: auto;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 10px;
+      }
+      th,
+      td {
+        border: 1px solid #ffffff; /* table borders white for clarity */
+        padding: 10px;
+        text-align: left;
+        vertical-align: top;
+      }
+      th {
+        background: #f0fbff;
+        color: #0f4c75;
+        font-weight: 700;
+      }
+      .back {
+        display: inline-block;
+        margin-top: 8px;
+        color: #0f4c75;
+        text-decoration: underline;
+      }
+      .refs {
+        margin-top: 18px;
+        font-size: 0.95rem;
+        color: #11495b;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <a class="back" href="awareness.html">← Back</a>
+      <header>
+        <h1>Principal Aquifer Types of India — Reference & Usage</h1>
+        <p class="lead">
+          Below are 11 commonly referenced aquifer types in Indian hydrogeology
+          and guidance on where and how they are typically used (groundwater
+          supply, irrigation, recharge potential, vulnerabilities).
+        </p>
+      </header>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Aquifer Type</th>
+              <th>Geological Setting / Notes</th>
+              <th>Typical Uses & Practical Guidance</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td><b>Indo-Gangetic Alluvial (Recent Alluvium)</b></td>
+              <td>
+                Thick, unconsolidated silt/sand/clay deposits across northern
+                plains; high transmissivity and storage.
+              </td>
+              <td>
+                High-yield wells for irrigation and municipal supply. Often the
+                most productive and extensively exploited aquifer in India;
+                monitor for over-abstraction and contamination (nitrate/arsenic
+                in spots).
+              </td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td><b>Riverine / Younger Alluvium & Alluvial Fans</b></td>
+              <td>
+                Shallow alluvial deposits along rivers and fans; variable
+                thickness and permeability.
+              </td>
+              <td>
+                Excellent for shallow wells & seasonal irrigation. Recharge is
+                efficient; avoid wells in flood zones without protection and
+                check seasonal water table fluctuations.
+              </td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td><b>Deltaic & Coastal Alluvium</b></td>
+              <td>
+                Sandy/clayey deposits in river deltas and coastal plains;
+                freshwater lenses often overlie saline layers.
+              </td>
+              <td>
+                Used for municipal and irrigation where freshwater lens exists;
+                high risk of seawater intrusion — controlled pumping and
+                monitoring required, along with managed aquifer recharge.
+              </td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td><b>Sandstone Aquifers (Vindhyan, Gondwana)</b></td>
+              <td>
+                Consolidated sandstones with intergranular porosity; extent in
+                parts of central & peninsular India.
+              </td>
+              <td>
+                Good yields where thick and well-sorted; used for regional
+                groundwater supply and irrigation wells. Well design must
+                consider depth and possible confined conditions.
+              </td>
+            </tr>
+            <tr>
+              <td>5</td>
+              <td><b>Carbonate / Limestone (Karst) Aquifers</b></td>
+              <td>
+                Solutionally enlarged conduits/joints — very high transmissivity
+                in conduits but heterogeneous.
+              </td>
+              <td>
+                Supply via springs and high-yield wells in karst zones;
+                vulnerable to rapid contamination from surface — safeguard
+                recharge and sanitation upstream.
+              </td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td><b>Basalt / Deccan Traps</b></td>
+              <td>
+                Layered basalt flows; primary porosity low, but vesicular tops
+                and fracture zones provide storage and flow.
+              </td>
+              <td>
+                Local and community wells drilled into vesicular & fractured
+                zones can yield water for drinking and small irrigation; yields
+                are patchy (site-specific hydrogeological survey needed).
+              </td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td><b>Crystalline Basement (Granite / Gneiss)</b></td>
+              <td>
+                Hard rocks with fractures and weathered zones — generally low
+                storage but usable where fractured.
+              </td>
+              <td>
+                Common rural drinking-water source via dug wells and borewells;
+                exploration guided by geophysics (to locate productive
+                fractures).
+              </td>
+            </tr>
+            <tr>
+              <td>8</td>
+              <td><b>Laterite & Saprolite Aquifers</b></td>
+              <td>
+                Weathered profiles (lateritic crusts) in tropical regions;
+                moderate porosity in weathered mantle.
+              </td>
+              <td>
+                Provide shallow supplies for domestic use and small-scale
+                irrigation; recharge is generally good but storage limited.
+              </td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td><b>Fractured Metamorphic Aquifers (schist, quartzite)</b></td>
+              <td>
+                Fracture-controlled flow in metamorphic rocks; yields variable
+                and localized.
+              </td>
+              <td>
+                Used where fractures are intersected; good practice is careful
+                siting and conservative pumping to avoid fast depletion.
+              </td>
+            </tr>
+            <tr>
+              <td>10</td>
+              <td>
+                <b>Glaciofluvial & Mountain Aquifers (Himalayan foothills)</b>
+              </td>
+              <td>
+                Sediments derived from glaciers and mountain streams — coarse
+                gravels and sands near valley floors.
+              </td>
+              <td>
+                Important sources of spring water and baseflow for downstream
+                communities; often used for drinking water and small-scale
+                irrigation. Protection of recharge catchments is critical.
+              </td>
+            </tr>
+            <tr>
+              <td>11</td>
+              <td><b>Coastal Sandy Aquifers & Freshwater Lenses</b></td>
+              <td>
+                Sandy coastal plains with fresh groundwater lenses floating on
+                saline water; thickness and lens stability are site-specific.
+              </td>
+              <td>
+                Used for coastal towns and agriculture where lenses exist —
+                managed pumping, monitoring and artificial recharge are
+                essential to prevent saline intrusion.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <section class="refs">
+        <h3 style="color: #0f4c75">References & further reading</h3>
+        <ul>
+          <li>
+            Central Ground Water Board — Atlas & reports on aquifer systems (see
+            National Aquifer Mapping programme). (CGWB).
+          </li>
+          <li>
+            Dynamic Groundwater Resource Assessment, India — CGWB (annual
+            reports for regional detail).
+          </li>
+          <li>
+            Regional hydrogeology papers (see academic summaries and CGWB
+            technical notes).
+          </li>
+        </ul>
+      </section>
+    </div>
+  </body>
+</html>
